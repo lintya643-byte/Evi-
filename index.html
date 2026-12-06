@@ -1956,17 +1956,16 @@ form.addEventListener('submit',async function(e) {
   const guestId =
     'ER-' + Date.now().toString(36).toUpperCase().slice(-6);
 
-  const payload = {
-
-    guestId,
-
-    nama:document.getElementById('nama').value.trim(),
-
-    kehadiran:document.getElementById('kehadiran').value,
-
-    ucapan:document.getElementById('ucapan').value.trim()
-
+    const payload = {
+    id_unik: guestId,
+    guestId: guestId,
+    nama: document.getElementById('nama').value.trim(),
+    status: document.getElementById('kehadiran').value,
+    kehadiran: document.getElementById('kehadiran').value,
+    doa: document.getElementById('ucapan').value.trim(),
+    ucapan: document.getElementById('ucapan').value.trim()
   };
+
 
   if(!SCRIPT_URL) {
 
