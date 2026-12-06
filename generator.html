@@ -176,7 +176,8 @@ Mas Kur & Keluarga</textarea>
 
       daftar.forEach((nama) => {
         const pesan = susunPesan(nama, gaya);
-        const waUrl = `https://whatsapp.com{encodeURIComponent(pesan)}`;
+        const waUrl = "https://whatsapp.com" + encodeURIComponent(pesan);
+
 
         const item = document.createElement("div");
         item.className = "list-item";
