@@ -1993,18 +1993,10 @@ form.addEventListener('submit',async function(e) {
     });
 
     document.getElementById('guest-id-text').textContent = guestId;
-
-    const namaTamuQr = document.getElementById('guest-name').innerText || 'Tamu Undangan';
-const jumlahTamuEl = document.querySelector('select, input[name*="guest"], input[name*="jumlah"]');
-const jumlahTamuQr = jumlahTamuEl ? jumlahTamuEl.value : '-';
-const dataQrLengkap = `Tamu: ${namaTamuQr} | Hadir: ${jumlahTamuQr} | ID: ${guestId}`;
-
 document.getElementById('guest-qr').src =
-  'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=' +
-  encodeURIComponent(dataQrLengkap);
+  'https://qrserver.com' +
+  encodeURIComponent(guestId);
 
-
-    form.hidden = true;
 
     document.getElementById('rsvp-success').hidden = false;
 
