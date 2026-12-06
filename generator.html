@@ -153,11 +153,11 @@ Mas Kur & Keluarga</textarea>
     const baseUrl = "https://" + "invitatione.vercel.app/";
 
     function susunPesan(namaTamu, gaya) {
-      const linkUndangan = `${baseUrl}?to=${encodeURIComponent(namaTamu)}`;
+      const linkUndangan = baseUrl + "?to=" + encodeURIComponent(namaTamu);
       if (gaya === "formal") {
-        return `Assalamu'alaikum Warahmatullahi Wabarakatuh.\n\nKepada Yth.\n*${namaTamu}*\n\nTanpa mengurangi rasa hormat, perkenankan kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada acara pernikahan kami:\n\n*Evi Lintya Alvani & Muhammad Rizqi Ramadlani*\nMinggu, 10 September 2028\nPukul 15.00 – 18.00 WIB\nBertempat di Kebin Coffee, Bogor\n\nInformasi lengkap mengenai acara dapat diakses melalui tautan berikut:\n${linkUndangan}\n\nMerupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir.\n\nWassalamu'alaikum Warahmatullahi Wabarakatuh.\n\nHormat kami,\n*Evi & Rama*`;
+        return `Assalamu'alaikum Warahmatullahi Wabarakatuh.\n\nKepada Yth.\n*${namaTamu}*\n\nTanpa mengurangi rasa hormat, perkenankan kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada acara pernikahan kami:\n\n*Evi Lintya Alvani & Muhammad Rizqi Ramadlani*\nMinggu, 10 September 2028\nPukul 15.00 – 18.00 WIB\nBertempat di Kebin Coffee, Bogor\n\nInformasi lengkap mengenai acara dapat diakses melalui tautan berikut:\n${linkUndangan}\n\n_Mohon kesediaannya untuk mengisi konfirmasi kehadiran (RSVP) pada undangan guna mendapatkan QR Code akses masuk acara._\n\nMerupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir.\n\nWassalamu'alaikum Warahmatullahi Wabarakatuh.\n\nHormat kami,\n*Evi & Rama*`;
       } else {
-        return `Halo *${namaTamu}*! ✨\n\nDengan penuh rasa syukur, kami mau berbagi kabar bahagia dan mengundang kamu untuk hadir di hari spesial pernikahan kami:\n\n*Evi & Rama*\nMinggu, 10 September 2028\n15.00 – 18.00 WIB · Kebin Coffee, Bogor\n\nDetail acara dan konfirmasi kehadiran bisa dicek langsung di sini ya:\n${linkUndangan}\n\nKehadiran dan doa restu kamu bakal sangat berarti buat langkah awal kami. Sampai ketemu di sana! 🤍`;
+        return `Halo *${namaTamu}*! ✨\n\nDengan penuh rasa syukur, kami mau berbagi kabar bahagia dan mengundang kamu untuk hadir di hari spesial pernikahan kami:\n\n*Evi & Rama*\nMinggu, 10 September 2028\n15.00 – 18.00 WIB · Kebin Coffee, Bogor\n\nDetail acara dan konfirmasi kehadiran bisa dicek langsung di sini ya:\n${linkUndangan}\n\n_Jangan lupa isi RSVP di dalam undangan dan simpan/screenshot QR Code-nya sebagai akses masuk acara ya!_\n\nKehadiran dan doa restu kamu bakal sangat berarti buat langkah awal kami. Sampai ketemu di sana! 🤍`;
       }
     }
 
@@ -177,8 +177,6 @@ Mas Kur & Keluarga</textarea>
       daftar.forEach((nama) => {
         const pesan = susunPesan(nama, gaya);
         const waUrl = "whatsapp://send?text=" + encodeURIComponent(pesan);
-
-
 
         const item = document.createElement("div");
         item.className = "list-item";
@@ -202,7 +200,6 @@ Mas Kur & Keluarga</textarea>
         const btnWa = document.createElement("a");
         btnWa.className = "btn-wa";
         btnWa.href = waUrl;
-        btnWa.target = "_blank";
         btnWa.innerText = "Kirim WA";
 
         actions.appendChild(btnCopy);
