@@ -1994,11 +1994,9 @@ form.addEventListener('submit',async function(e) {
 
     document.getElementById('guest-id-text').textContent = guestId;
 document.getElementById('guest-qr').src =
-  'https://qrserver.com' +
+  'https://' + 'api.' + 'qrserver.com' +
   '/v1/create-qr-code/?size=200x200&data=' +
   encodeURIComponent(guestId);
-
-
 
     document.getElementById('rsvp-success').hidden = false;
 
