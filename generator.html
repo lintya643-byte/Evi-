@@ -11,19 +11,19 @@
       color: #3d352e;
       display: flex;
       justify-content: center;
-      padding: 24px 16px;
+      padding: 20px 14px;
       margin: 0;
     }
     .card {
       background: #ffffff;
-      max-width: 440px;
+      max-width: 480px;
       width: 100%;
-      padding: 28px 24px;
+      padding: 24px 20px;
       border-radius: 16px;
       box-shadow: 0 4px 20px rgba(61, 53, 46, 0.08);
     }
     h2 {
-      margin: 0 0 6px;
+      margin: 0 0 4px;
       font-family: Georgia, serif;
       font-weight: normal;
       font-size: 24px;
@@ -33,7 +33,7 @@
       text-align: center;
       font-size: 13px;
       color: #7a6f64;
-      margin: 0 0 24px;
+      margin: 0 0 20px;
     }
     label {
       display: block;
@@ -41,7 +41,12 @@
       font-weight: 600;
       margin-bottom: 6px;
     }
-    input, select, textarea {
+    .hint {
+      font-size: 12px;
+      color: #7a6f64;
+      margin: -2px 0 8px;
+    }
+    textarea, select {
       width: 100%;
       padding: 12px;
       border: 1px solid #d6cbbd;
@@ -51,14 +56,14 @@
       margin-bottom: 16px;
       background: #faf8f5;
       color: #3d352e;
-    }
-    textarea {
-      height: 190px;
-      resize: vertical;
-      line-height: 1.5;
       font-family: inherit;
     }
-    button {
+    textarea {
+      height: 180px;
+      resize: vertical;
+      line-height: 1.5;
+    }
+    button.btn-buat {
       width: 100%;
       padding: 14px;
       background-color: #5c4f42;
@@ -68,17 +73,50 @@
       font-size: 15px;
       font-weight: 600;
       cursor: pointer;
+      margin-bottom: 18px;
     }
-    button:active {
+    button.btn-buat:active {
       background-color: #463b31;
     }
-    .status {
-      text-align: center;
-      font-size: 13px;
-      color: #2e7d32;
-      margin-top: 12px;
-      font-weight: 500;
-      min-height: 18px;
+    .list-item {
+      background: #faf8f5;
+      border: 1px solid #e5ddd3;
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .guest-title {
+      font-weight: 600;
+      font-size: 14px;
+      word-break: break-word;
+    }
+    .actions {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .btn-wa {
+      background-color: #25D366;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .btn-copy {
+      background-color: #e5ddd3;
+      color: #3d352e;
+      border: none;
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
     }
   </style>
 </head>
@@ -87,55 +125,93 @@
     <h2>Generator Undangan</h2>
     <p class="subtitle">Evi & Rama · 10 September 2028</p>
 
-    <label for="nama">Nama Tamu Undangan</label>
-    <input type="text" id="nama" placeholder="Contoh: Bapak Budi Santoso & Keluarga" oninput="updatePesan()">
+    <label for="daftarNama">Daftar Nama Tamu (1 nama per baris)</label>
+    <p class="hint">Kamu bisa menambah atau mengganti daftar nama di bawah ini kapan saja.</p>
+    <textarea id="daftarNama">Mba Indah & Partner
+Engka & Partner
+Mba Enta & Suami
+Freshia & Suami
+Mas Hadi & Istri
+Mba Dewi & Suami
+Mas Bagas & Istri
+Lia & Suami
+Om Rendi & Keluarga
+Mas Kur & Keluarga</textarea>
 
     <label for="gaya">Gaya Bahasa Pesan</label>
-    <select id="gaya" onchange="updatePesan()">
+    <select id="gaya" onchange="buatDaftar()">
       <option value="formal">Formal / Sopan (Keluarga & Rekan Kerja)</option>
       <option value="santai">Hangat & Santai (Teman & Sahabat)</option>
     </select>
 
-    <label for="hasil">Pratinjau Pesan WhatsApp</label>
-    <textarea id="hasil" readonly></textarea>
+    <button class="btn-buat" onclick="buatDaftar()">Perbarui Daftar Link</button>
 
-    <button onclick="salinPesan()">Salin Pesan & Link</button>
-    <div class="status" id="status"></div>
+    <div id="hasilDaftar"></div>
   </div>
 
   <script>
-    const baseUrl = "https://invitatione.vercel.app/";
+    const baseUrl = "https://vercel.app";
 
-    function updatePesan() {
-      const namaInput = document.getElementById("nama").value.trim();
-      const gaya = document.getElementById("gaya").value;
-      const namaTamu = namaInput || "Keluarga dan Teman";
-      const linkUndangan = namaInput 
-        ? `${baseUrl}?to=${encodeURIComponent(namaInput)}` 
-        : baseUrl;
-
-      let teks = "";
+    function susunPesan(namaTamu, gaya) {
+      const linkUndangan = `${baseUrl}?to=${encodeURIComponent(namaTamu)}`;
       if (gaya === "formal") {
-        teks = `Assalamu'alaikum Warahmatullahi Wabarakatuh.\n\nKepada Yth.\n*${namaTamu}*\n\nTanpa mengurangi rasa hormat, perkenankan kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada acara pernikahan kami:\n\n*Evi Lintya Alvani & Muhammad Rizqi Ramadlani*\nMinggu, 10 September 2028\nPukul 15.00 – 18.00 WIB\nBertempat di Kebin Coffee, Bogor\n\nInformasi lengkap mengenai acara dapat diakses melalui tautan berikut:\n${linkUndangan}\n\nMerupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir.\n\nWassalamu'alaikum Warahmatullahi Wabarakatuh.\n\nHormat kami,\n*Evi & Rama*`;
+        return `Assalamu'alaikum Warahmatullahi Wabarakatuh.\n\nKepada Yth.\n*${namaTamu}*\n\nTanpa mengurangi rasa hormat, perkenankan kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada acara pernikahan kami:\n\n*Evi Lintya Alvani & Muhammad Rizqi Ramadlani*\nMinggu, 10 September 2028\nPukul 15.00 – 18.00 WIB\nBertempat di Kebin Coffee, Bogor\n\nInformasi lengkap mengenai acara dapat diakses melalui tautan berikut:\n${linkUndangan}\n\nMerupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir.\n\nWassalamu'alaikum Warahmatullahi Wabarakatuh.\n\nHormat kami,\n*Evi & Rama*`;
       } else {
-        teks = `Halo *${namaTamu}*! ✨\n\nDengan penuh rasa syukur, kami mau berbagi kabar bahagia dan mengundang kamu untuk hadir di hari spesial pernikahan kami:\n\n*Evi & Rama*\nMinggu, 10 September 2028\n15.00 – 18.00 WIB · Kebin Coffee, Bogor\n\nDetail acara dan konfirmasi kehadiran bisa dicek langsung di sini ya:\n${linkUndangan}\n\nKehadiran dan doa restu kamu bakal sangat berarti buat langkah awal kami. Sampai ketemu di sana! 🤍`;
+        return `Halo *${namaTamu}*! ✨\n\nDengan penuh rasa syukur, kami mau berbagi kabar bahagia dan mengundang kamu untuk hadir di hari spesial pernikahan kami:\n\n*Evi & Rama*\nMinggu, 10 September 2028\n15.00 – 18.00 WIB · Kebin Coffee, Bogor\n\nDetail acara dan konfirmasi kehadiran bisa dicek langsung di sini ya:\n${linkUndangan}\n\nKehadiran dan doa restu kamu bakal sangat berarti buat langkah awal kami. Sampai ketemu di sana! 🤍`;
+      }
+    }
+
+    function buatDaftar() {
+      const input = document.getElementById("daftarNama").value;
+      const gaya = document.getElementById("gaya").value;
+      const wadah = document.getElementById("hasilDaftar");
+      wadah.innerHTML = "";
+
+      const daftar = input.split("\n").map(n => n.trim()).filter(n => n !== "");
+
+      if (daftar.length === 0) {
+        alert("Ketik minimal satu nama tamu dulu ya!");
+        return;
       }
 
-      document.getElementById("hasil").value = teks;
+      daftar.forEach((nama) => {
+        const pesan = susunPesan(nama, gaya);
+        const waUrl = `https://whatsapp.com{encodeURIComponent(pesan)}`;
+
+        const item = document.createElement("div");
+        item.className = "list-item";
+
+        const title = document.createElement("div");
+        title.className = "guest-title";
+        title.innerText = nama;
+
+        const actions = document.createElement("div");
+        actions.className = "actions";
+
+        const btnCopy = document.createElement("button");
+        btnCopy.className = "btn-copy";
+        btnCopy.innerText = "Salin";
+        btnCopy.onclick = () => {
+          navigator.clipboard.writeText(pesan);
+          btnCopy.innerText = "✓ Tersalin";
+          setTimeout(() => { btnCopy.innerText = "Salin"; }, 2000);
+        };
+
+        const btnWa = document.createElement("a");
+        btnWa.className = "btn-wa";
+        btnWa.href = waUrl;
+        btnWa.target = "_blank";
+        btnWa.innerText = "Kirim WA";
+
+        actions.appendChild(btnCopy);
+        actions.appendChild(btnWa);
+        item.appendChild(title);
+        item.appendChild(actions);
+        wadah.appendChild(item);
+      });
     }
 
-    function salinPesan() {
-      const textarea = document.getElementById("hasil");
-      textarea.select();
-      textarea.setSelectionRange(0, 99999);
-      navigator.clipboard.writeText(textarea.value);
-      
-      const status = document.getElementById("status");
-      status.innerText = "✓ Pesan & link berhasil disalin!";
-      setTimeout(() => { status.innerText = ""; }, 2500);
-    }
-
-    updatePesan();
+    buatDaftar();
   </script>
 </body>
 </html>
