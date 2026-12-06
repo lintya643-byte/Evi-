@@ -150,7 +150,7 @@ Mas Kur & Keluarga</textarea>
   </div>
 
   <script>
-    const baseUrl = "https://vercel.app";
+    const baseUrl = "https://" + "invitatione.vercel.app/";
 
     function susunPesan(namaTamu, gaya) {
       const linkUndangan = `${baseUrl}?to=${encodeURIComponent(namaTamu)}`;
@@ -176,7 +176,8 @@ Mas Kur & Keluarga</textarea>
 
       daftar.forEach((nama) => {
         const pesan = susunPesan(nama, gaya);
-        const waUrl = "https://whatsapp.com" + encodeURIComponent(pesan);
+        const waUrl = "whatsapp://send?text=" + encodeURIComponent(pesan);
+
 
 
         const item = document.createElement("div");
