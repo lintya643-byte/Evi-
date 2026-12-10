@@ -153,7 +153,7 @@ body.invitation-locked {
   align-items:flex-end;
   justify-content:center;
   text-align:center;
-  padding:28px 20px 104px;
+  padding:24px 20px 88px;
   overflow:hidden;
   background:#352D28;
   color:#FCFAF6;
@@ -200,39 +200,40 @@ body.invitation-locked {
 .hero-content {
   position:relative;
   z-index:2;
-  width:100%;
-  max-width:420px;
+  width:auto;
+  max-width:86vw;
   margin:0 auto;
 }
 
 .hero-guest-box {
-  background:rgba(246,242,235,.92);
-  backdrop-filter:blur(8px);
-  -webkit-backdrop-filter:blur(8px);
+  display:inline-block;
+  background:rgba(246,242,235,.86);
+  backdrop-filter:blur(6px);
+  -webkit-backdrop-filter:blur(6px);
   color:var(--ink);
-  border:1px solid rgba(217,205,189,.95);
-  border-radius:18px;
-  padding:15px 22px;
-  box-shadow:0 12px 28px rgba(25,20,17,.24);
+  border:1px solid rgba(217,205,189,.9);
+  border-radius:14px;
+  padding:9px 16px;
+  box-shadow:0 6px 18px rgba(25,20,17,.18);
   opacity:0;
   animation:coverReveal .85s ease .2s forwards;
 }
 
 .hero .guest-label {
   color:var(--muted);
-  font-size:8.5px;
-  letter-spacing:2.6px;
+  font-size:7.5px;
+  letter-spacing:2.2px;
   text-transform:uppercase;
-  margin:0 0 5px;
+  margin:0 0 2px;
   opacity:1;
 }
 
 .hero #guest-name {
   color:var(--ink);
   font-family:var(--serif);
-  font-size:clamp(22px,5.2vw,30px);
+  font-size:clamp(18px,4.2vw,23px);
   font-weight:500;
-  line-height:1.2;
+  line-height:1.15;
   margin:0;
   overflow-wrap:anywhere;
   opacity:1;
@@ -1101,7 +1102,7 @@ body.invitation-open .music-btn {
   }
 
   .hero {
-    padding:28px 20px 100px;
+    padding:24px 20px 88px;
   }
 
   .couple-grid {
@@ -1228,7 +1229,6 @@ body.invitation-open .music-btn {
 
 <header class="hero" id="hero">
 
-  
   <img src="us.JPG" class="hero-photo" alt="The Wedding of Evi & Rama">
 
   <div class="hero-overlay"></div>
