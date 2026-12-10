@@ -100,6 +100,8 @@ body.invitation-locked {
 .container {
   max-width:1000px;
   margin:auto;
+  position:relative;
+  z-index:2;
 }
 
 .center {
@@ -292,16 +294,79 @@ body.invitation-locked {
 }
 
 /* =================================
-   OPENING / VERSE
+   DECORATIVE ACCENTS (LILIES, LACE & CAT)
 ================================= */
 
 .opening {
+  position:relative;
   padding:115px 25px;
   background:var(--paper);
   min-height:100svh;
   display:flex;
   flex-direction:column;
   justify-content:center;
+  overflow:hidden;
+}
+
+.opening > *:not(.corner-lily) {
+  position:relative;
+  z-index:2;
+}
+
+.corner-lily {
+  position:absolute;
+  top:-10px;
+  right:-14px;
+  width:clamp(125px,24vw,190px);
+  height:auto;
+  pointer-events:none;
+  user-select:none;
+  opacity:.86;
+  z-index:1;
+}
+
+.centre-lily-divider {
+  width:min(260px,72vw);
+  height:auto;
+  margin:0 auto 14px;
+  pointer-events:none;
+  user-select:none;
+  opacity:.9;
+}
+
+.lace-textured {
+  position:relative;
+  overflow:hidden;
+}
+
+.lace-textured::before {
+  content:'';
+  position:absolute;
+  inset:0;
+  background:url("background .JPG") center/cover no-repeat;
+  opacity:.18;
+  pointer-events:none;
+  z-index:0;
+}
+
+.lace-textured > * {
+  position:relative;
+  z-index:1;
+}
+
+.note-with-cat {
+  position:relative;
+  overflow:hidden;
+}
+
+.cat-accent {
+  display:block;
+  width:clamp(84px,20vw,118px);
+  height:auto;
+  margin:22px 0 0 auto;
+  pointer-events:none;
+  user-select:none;
+  opacity:.92;
 }
 
 .arabic {
@@ -1255,6 +1320,8 @@ body.invitation-open .music-btn {
 
 <section id="opening" class="opening center reveal">
 
+  <img src="corner.png" alt="" aria-hidden="true" class="corner-lily">
+
   <p class="eyebrow">In the name of Allah</p>
 
   <p class="arabic" dir="rtl" lang="ar">
@@ -1279,9 +1346,11 @@ body.invitation-open .music-btn {
 
 <!-- COUPLE & LDR JOURNEY -->
 
-<section class="couple-section reveal">
+<section class="couple-section lace-textured reveal">
 
   <div class="container center">
+
+    <img src="centre.png" alt="" aria-hidden="true" class="centre-lily-divider">
 
     <p class="eyebrow">The Beginning of Forever</p>
 
@@ -1459,7 +1528,7 @@ body.invitation-open .music-btn {
 
 <!-- GALLERY -->
 
-<section class="gallery-section reveal">
+<section class="gallery-section lace-textured reveal">
 
   <div class="container center">
 
@@ -1553,7 +1622,7 @@ body.invitation-open .music-btn {
 
     </div>
 
-    <div class="note">
+    <div class="note note-with-cat">
 
       <h3 class="note-title">A Little Note</h3>
 
@@ -1563,6 +1632,8 @@ body.invitation-open .music-btn {
         <li>Area parkir tersedia di sekitar lokasi acara. Silakan mengikuti arahan petugas saat tiba.</li>
       </ul>
 
+      <img src="cat.png" alt="" aria-hidden="true" class="cat-accent">
+
     </div>
 
   </div>
@@ -1571,7 +1642,7 @@ body.invitation-open .music-btn {
 
 <!-- GIFT -->
 
-<section class="section gift-section reveal">
+<section class="section gift-section lace-textured reveal">
 
   <div class="container center">
 
