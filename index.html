@@ -308,20 +308,21 @@ body.invitation-locked {
   overflow:hidden;
 }
 
-.opening > *:not(.lily-corner-top-right) {
+.opening > *:not(.lily-corner-top-left) {
   position:relative;
   z-index:2;
 }
 
-.lily-corner-top-right {
+.lily-corner-top-left {
   position:absolute;
   top:-10px;
-  right:-14px;
-  width:clamp(120px,22vw,180px);
+  left:-14px;
+  width:clamp(115px,21vw,172px);
   height:auto;
+  transform:scaleX(-1);
   pointer-events:none;
   user-select:none;
-  opacity:.84;
+  opacity:.82;
   z-index:1;
 }
 
@@ -340,22 +341,13 @@ body.invitation-locked {
   position:absolute;
   bottom:-12px;
   left:-14px;
-  width:clamp(115px,21vw,170px);
+  width:clamp(110px,20vw,162px);
   height:auto;
   transform:scaleX(-1) rotate(-8deg);
   pointer-events:none;
   user-select:none;
-  opacity:.78;
+  opacity:.74;
   z-index:1;
-}
-
-.centre-lily-divider {
-  width:min(250px,70vw);
-  height:auto;
-  margin:0 auto 14px;
-  pointer-events:none;
-  user-select:none;
-  opacity:.9;
 }
 
 .lace-textured {
@@ -1342,7 +1334,7 @@ body.invitation-open .music-btn {
 
 <section id="opening" class="opening center reveal">
 
-  <img src="corner.png" alt="" aria-hidden="true" class="lily-corner-top-right">
+  <img src="corner.png" alt="" aria-hidden="true" class="lily-corner-top-left">
 
   <p class="eyebrow">In the name of Allah</p>
 
@@ -1371,8 +1363,6 @@ body.invitation-open .music-btn {
 <section class="couple-section lace-textured reveal">
 
   <div class="container center">
-
-    <img src="centre.png" alt="" aria-hidden="true" class="centre-lily-divider">
 
     <p class="eyebrow">The Beginning of Forever</p>
 
@@ -1669,8 +1659,6 @@ body.invitation-open .music-btn {
 <section class="section gift-section lace-textured reveal">
 
   <div class="container center">
-
-    <img src="centre.png" alt="" aria-hidden="true" class="centre-lily-divider">
 
     <p class="eyebrow">A Token of Love</p>
 
