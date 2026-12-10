@@ -294,7 +294,7 @@ body.invitation-locked {
 }
 
 /* =================================
-   DECORATIVE ACCENTS (LILIES, LACE & CAT)
+   DECORATIVE ACCENTS PER SECTION
 ================================= */
 
 .opening {
@@ -308,25 +308,49 @@ body.invitation-locked {
   overflow:hidden;
 }
 
-.opening > *:not(.corner-lily) {
+.opening > *:not(.lily-corner-top-right) {
   position:relative;
   z-index:2;
 }
 
-.corner-lily {
+.lily-corner-top-right {
   position:absolute;
   top:-10px;
   right:-14px;
-  width:clamp(125px,24vw,190px);
+  width:clamp(120px,22vw,180px);
   height:auto;
   pointer-events:none;
   user-select:none;
-  opacity:.86;
+  opacity:.84;
+  z-index:1;
+}
+
+.timeline-section {
+  position:relative;
+  background:var(--paper);
+  overflow:hidden;
+}
+
+.timeline-section > *:not(.lily-corner-bottom-left) {
+  position:relative;
+  z-index:2;
+}
+
+.lily-corner-bottom-left {
+  position:absolute;
+  bottom:-12px;
+  left:-14px;
+  width:clamp(115px,21vw,170px);
+  height:auto;
+  transform:scaleX(-1) rotate(-8deg);
+  pointer-events:none;
+  user-select:none;
+  opacity:.78;
   z-index:1;
 }
 
 .centre-lily-divider {
-  width:min(260px,72vw);
+  width:min(250px,70vw);
   height:auto;
   margin:0 auto 14px;
   pointer-events:none;
@@ -812,8 +836,6 @@ body.invitation-locked {
 /* =================================
    TIMELINE
 ================================= */
-
-.timeline-section {background:var(--paper)}
 
 .timeline {
   max-width:590px;
@@ -1320,7 +1342,7 @@ body.invitation-open .music-btn {
 
 <section id="opening" class="opening center reveal">
 
-  <img src="corner.png" alt="" aria-hidden="true" class="corner-lily">
+  <img src="corner.png" alt="" aria-hidden="true" class="lily-corner-top-right">
 
   <p class="eyebrow">In the name of Allah</p>
 
@@ -1568,6 +1590,8 @@ body.invitation-open .music-btn {
 
 <section class="section timeline-section reveal">
 
+  <img src="corner.png" alt="" aria-hidden="true" class="lily-corner-bottom-left">
+
   <div class="container center">
 
     <p class="eyebrow">The Celebration</p>
@@ -1645,6 +1669,8 @@ body.invitation-open .music-btn {
 <section class="section gift-section lace-textured reveal">
 
   <div class="container center">
+
+    <img src="centre.png" alt="" aria-hidden="true" class="centre-lily-divider">
 
     <p class="eyebrow">A Token of Love</p>
 
