@@ -63,9 +63,11 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 
 /* OPENING */
 .opening{position:relative;min-height:100svh;padding:110px 24px;background:var(--paper);display:flex;flex-direction:column;justify-content:center;align-items:center;overflow:hidden}
-.opening>*:not(.lily-corner-top-left){position:relative;z-index:2}
+.opening>*:not(.lily-corner-top-left):not(.lily-corner-top-right){position:relative;z-index:2}
 .lily-corner-top-left{position:absolute;top:0;left:-6px;width:clamp(75px,12vw,110px);height:auto;transform:scaleX(-1) translate(-25px,-20px);pointer-events:none;opacity:0;z-index:1;transition:opacity 1s ease,transform 1.2s var(--ease)}
 .opening.visible .lily-corner-top-left{opacity:.68;transform:scaleX(-1) translate(0,0)}
+.lily-corner-top-right{position:absolute;top:0;right:-6px;width:clamp(75px,12vw,110px);height:auto;transform:translate(25px,-20px);pointer-events:none;opacity:0;z-index:1;transition:opacity 1s ease,transform 1.2s var(--ease)}
+.opening.visible .lily-corner-top-right{opacity:.68;transform:translate(0,0)}
 .verse{font-family:var(--serif);font-style:italic;font-size:clamp(20px,3vw,27px);line-height:1.65;max-width:620px;margin:30px auto 18px;padding:0 12px}
 .verse-ref{font-family:var(--sans);font-size:8px;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);margin:0}
 
@@ -236,7 +238,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
 @media(max-width:650px){
   .section,.couple-section,.gallery-section{padding:76px 21px}
   .opening{min-height:100svh;padding:85px 22px}
-  .lily-corner-top-left{width:70px}
+  .lily-corner-top-left,.lily-corner-top-right{width:70px}
   .verse{font-size:19px;line-height:1.65;margin:24px auto 17px;padding:0 8px}
   .section-title{font-size:43px}
   .section-copy{font-size:10.5px;line-height:1.9}
@@ -281,7 +283,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
 }
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
-  .hero-guest-box,.hero-bottom,.reveal,.person-photo,.couple-bridge,.ldr-ticket,.countdown-wrap,.venue,.gallery-item,.timeline-item,.note,.gift-card,.rsvp-form,.lily-corner-top-left,.lily-corner-bottom-left,.centre-lily-divider,.cat-accent{opacity:1;transform:none}
+  .hero-guest-box,.hero-bottom,.reveal,.person-photo,.couple-bridge,.ldr-ticket,.countdown-wrap,.venue,.gallery-item,.timeline-item,.note,.gift-card,.rsvp-form,.lily-corner-top-left,.lily-corner-top-right,.lily-corner-bottom-left,.centre-lily-divider,.cat-accent{opacity:1;transform:none}
 }
 </style>
 </head>
@@ -301,6 +303,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
 
 <section id="opening" class="opening center reveal">
   <img src="corner.png" alt="" aria-hidden="true" class="lily-corner-top-left">
+  <img src="corner.png" alt="" aria-hidden="true" class="lily-corner-top-right">
   <p class="eyebrow">A Quiet Promise</p>
   <blockquote class="verse">"Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang."</blockquote>
   <p class="verse-ref">QS. Ar-Rum : 21</p>
