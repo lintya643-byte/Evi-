@@ -471,7 +471,7 @@ body.invitation-locked {
 }
 
 /* =================================
-   COUPLE & LDR JOURNEY (ONE BY ONE)
+   COUPLE & LDR JOURNEY (PER-ITEM SCROLL)
 ================================= */
 
 .couple-section {
@@ -492,27 +492,27 @@ body.invitation-locked {
 .person {
   text-align:center;
   opacity:0;
-  transition:transform 1.1s var(--ease-slide), opacity .9s ease;
+  transition:transform 1.15s var(--ease-slide), opacity .95s ease;
 }
 
 .person-bride {
-  transform:translateX(-72px) rotate(-2deg);
+  transform:translateX(-82px) rotate(-2.5deg);
 }
 
 .person-groom {
-  transform:translateX(72px) rotate(2deg);
+  transform:translateX(82px) rotate(2.5deg);
 }
 
-.couple-section.visible .person-bride {
+.person.is-shown.person-bride,
+.couple-section.visible .person.is-shown.person-bride {
   opacity:1;
   transform:translateX(0) rotate(0deg);
-  transition-delay:.18s;
 }
 
-.couple-section.visible .person-groom {
+.person.is-shown.person-groom,
+.couple-section.visible .person.is-shown.person-groom {
   opacity:1;
   transform:translateX(0) rotate(0deg);
-  transition-delay:1.05s;
 }
 
 .person-photo {
@@ -537,12 +537,12 @@ body.invitation-locked {
   transition:transform .95s var(--ease-slide);
 }
 
-.couple-section.visible .person-bride .person-photo {
-  animation:brideFloat 5.5s ease-in-out 1.45s infinite;
+.person-bride.is-shown .person-photo {
+  animation:brideFloat 5.5s ease-in-out 1.2s infinite;
 }
 
-.couple-section.visible .person-groom .person-photo {
-  animation:groomFloat 5.5s ease-in-out 2.3s infinite;
+.person-groom.is-shown .person-photo {
+  animation:groomFloat 5.5s ease-in-out 1.45s infinite;
 }
 
 @keyframes brideFloat {
@@ -582,11 +582,12 @@ body.invitation-locked {
   justify-content:center;
   gap:4px;
   opacity:0;
-  transform:translateY(22px) scale(.94);
-  transition:opacity .85s ease .65s, transform .95s var(--ease-slide) .65s;
+  transform:translateY(26px) scale(.92);
+  transition:opacity .9s ease .15s, transform 1s var(--ease-slide) .15s;
 }
 
-.couple-section.visible .couple-bridge {
+.couple-bridge.is-shown,
+.couple-section.visible .couple-bridge.is-shown {
   opacity:1;
   transform:translateY(0) scale(1);
 }
@@ -640,11 +641,12 @@ body.invitation-locked {
   box-shadow:0 14px 36px rgba(53,45,40,.06);
   position:relative;
   opacity:0;
-  transform:translateY(42px);
-  transition:opacity .95s ease 1.65s, transform 1.05s var(--ease-slide) 1.65s;
+  transform:translateY(48px);
+  transition:opacity .95s ease .12s, transform 1.05s var(--ease-slide) .12s;
 }
 
-.couple-section.visible .ldr-ticket {
+.ldr-ticket.is-shown,
+.couple-section.visible .ldr-ticket.is-shown {
   opacity:1;
   transform:translateY(0);
 }
@@ -1316,15 +1318,17 @@ body.invitation-open .music-btn {
   }
 
   .person-bride {
-    transform:translateX(-58px) rotate(-2deg);
+    transform:translateX(-64px) rotate(-2.5deg);
   }
 
   .person-groom {
-    transform:translateX(58px) rotate(2deg);
+    transform:translateX(64px) rotate(2.5deg);
   }
 
-  .couple-section.visible .person-bride,
-  .couple-section.visible .person-groom {
+  .person.is-shown.person-bride,
+  .couple-section.visible .person.is-shown.person-bride,
+  .person.is-shown.person-groom,
+  .couple-section.visible .person.is-shown.person-groom {
     transform:translateX(0) rotate(0deg);
   }
 
@@ -1493,7 +1497,7 @@ body.invitation-open .music-btn {
 
     <div class="couple-grid">
 
-      <div class="person person-bride">
+      <div class="person person-bride couple-step">
 
         <p class="eyebrow">The Bride</p>
 
@@ -1510,7 +1514,7 @@ body.invitation-open .music-btn {
 
       </div>
 
-      <div class="couple-bridge" aria-hidden="true">
+      <div class="couple-bridge couple-step" aria-hidden="true">
         <svg class="bridge-arrow desktop-arrow" viewBox="0 0 136 28" fill="none" xmlns="http://www.w3.org/2000/svg">
           <line class="bridge-dash" x1="12" y1="14" x2="120" y2="14" stroke="#B49A78" stroke-width="1.2"/>
           <circle cx="12" cy="14" r="2.8" fill="#FCFAF6" stroke="#788476" stroke-width="1.4"/>
@@ -1530,7 +1534,7 @@ body.invitation-open .music-btn {
         </svg>
       </div>
 
-      <div class="person person-groom">
+      <div class="person person-groom couple-step">
 
         <p class="eyebrow">The Groom</p>
 
@@ -1551,7 +1555,7 @@ body.invitation-open .music-btn {
 
     <!-- VINTAGE JOURNEY CARD -->
 
-    <div class="ldr-ticket" aria-label="Perjalanan Jarak Jauh Menuju Hari Pernikahan">
+    <div class="ldr-ticket couple-step" aria-label="Perjalanan Jarak Jauh Menuju Hari Pernikahan">
 
       <div class="ticket-top">
         <span>Across Miles & Time</span>
@@ -2018,7 +2022,7 @@ updateCountdown();
 setInterval(updateCountdown,1000);
 
 /* =================================
-   SCROLL REVEAL
+   SCROLL REVEAL (SECTIONS & COUPLE STEPS)
 ================================= */
 
 const observer = new IntersectionObserver(entries => {
@@ -2037,8 +2041,28 @@ const observer = new IntersectionObserver(entries => {
 
 },{threshold:0.04,rootMargin:'0px 0px -24px 0px'});
 
+const stepObserver = new IntersectionObserver(entries => {
+
+  entries.forEach(entry => {
+
+    if(entry.isIntersecting) {
+
+      entry.target.classList.add('is-shown');
+
+      stepObserver.unobserve(entry.target);
+
+    }
+
+  });
+
+},{threshold:0.18,rootMargin:'0px 0px -36px 0px'});
+
 document.querySelectorAll('.reveal').forEach(el => {
   observer.observe(el);
+});
+
+document.querySelectorAll('.couple-step').forEach(el => {
+  stepObserver.observe(el);
 });
 
 /* =================================
@@ -2213,6 +2237,12 @@ openButton.addEventListener('click',async function() {
             observer.observe(section);
 
           }
+
+        });
+
+        document.querySelectorAll('.couple-step').forEach(function(step) {
+
+          stepObserver.observe(step);
 
         });
 
