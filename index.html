@@ -471,7 +471,7 @@ body.invitation-locked {
 }
 
 /* =================================
-   COUPLE & LDR JOURNEY
+   COUPLE & LDR JOURNEY (ONE BY ONE)
 ================================= */
 
 .couple-section {
@@ -492,27 +492,27 @@ body.invitation-locked {
 .person {
   text-align:center;
   opacity:0;
-  transition:transform 1.15s var(--ease-slide), opacity .95s ease;
+  transition:transform 1.1s var(--ease-slide), opacity .9s ease;
 }
 
 .person-bride {
-  transform:translateX(-76px) rotate(-2.5deg);
+  transform:translateX(-72px) rotate(-2deg);
 }
 
 .person-groom {
-  transform:translateX(76px) rotate(2.5deg);
+  transform:translateX(72px) rotate(2deg);
 }
 
 .couple-section.visible .person-bride {
   opacity:1;
   transform:translateX(0) rotate(0deg);
-  transition-delay:.16s;
+  transition-delay:.18s;
 }
 
 .couple-section.visible .person-groom {
   opacity:1;
   transform:translateX(0) rotate(0deg);
-  transition-delay:.46s;
+  transition-delay:1.05s;
 }
 
 .person-photo {
@@ -538,11 +538,11 @@ body.invitation-locked {
 }
 
 .couple-section.visible .person-bride .person-photo {
-  animation:brideFloat 5.5s ease-in-out 1.35s infinite;
+  animation:brideFloat 5.5s ease-in-out 1.45s infinite;
 }
 
 .couple-section.visible .person-groom .person-photo {
-  animation:groomFloat 5.5s ease-in-out 1.65s infinite;
+  animation:groomFloat 5.5s ease-in-out 2.3s infinite;
 }
 
 @keyframes brideFloat {
@@ -582,8 +582,8 @@ body.invitation-locked {
   justify-content:center;
   gap:4px;
   opacity:0;
-  transition:opacity .9s ease .28s, transform 1s var(--ease-slide) .28s;
   transform:translateY(22px) scale(.94);
+  transition:opacity .85s ease .65s, transform .95s var(--ease-slide) .65s;
 }
 
 .couple-section.visible .couple-bridge {
@@ -640,8 +640,8 @@ body.invitation-locked {
   box-shadow:0 14px 36px rgba(53,45,40,.06);
   position:relative;
   opacity:0;
-  transform:translateY(44px);
-  transition:opacity .95s ease .5s, transform 1.05s var(--ease-slide) .5s;
+  transform:translateY(42px);
+  transition:opacity .95s ease 1.65s, transform 1.05s var(--ease-slide) 1.65s;
 }
 
 .couple-section.visible .ldr-ticket {
@@ -1316,11 +1316,11 @@ body.invitation-open .music-btn {
   }
 
   .person-bride {
-    transform:translateX(-58px) rotate(-2.5deg);
+    transform:translateX(-58px) rotate(-2deg);
   }
 
   .person-groom {
-    transform:translateX(58px) rotate(2.5deg);
+    transform:translateX(58px) rotate(2deg);
   }
 
   .couple-section.visible .person-bride,
