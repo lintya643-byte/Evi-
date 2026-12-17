@@ -323,7 +323,7 @@ body.invitation-locked {
 
 .opening {
   position:relative;
-  padding:58px 24px 52px;
+  padding:64px 24px 52px;
   background:var(--paper);
   display:flex;
   flex-direction:column;
@@ -338,11 +338,11 @@ body.invitation-locked {
 
 .lily-corner-top-left {
   position:absolute;
-  top:4px;
-  left:-10px;
-  width:clamp(90px,15vw,122px);
+  top:0;
+  left:-6px;
+  width:clamp(72px,12vw,105px);
   height:auto;
-  transform:scaleX(-1) translate(-36px, -24px);
+  transform:scaleX(-1) translate(-32px, -24px);
   pointer-events:none;
   user-select:none;
   opacity:0;
@@ -351,7 +351,7 @@ body.invitation-locked {
 }
 
 .opening.visible .lily-corner-top-left {
-  opacity:.78;
+  opacity:.72;
   transform:scaleX(-1) translate(0, 0);
 }
 
@@ -448,8 +448,9 @@ body.invitation-locked {
   font-style:italic;
   font-size:clamp(17.5px,2.4vw,21px);
   line-height:1.58;
-  max-width:620px;
-  margin:14px auto 12px;
+  max-width:600px;
+  margin:16px auto 12px;
+  padding:0 16px;
 }
 
 .verse-ref {
@@ -512,15 +513,16 @@ body.invitation-locked {
   border:1px solid rgba(180,154,120,.45);
   box-shadow:0 14px 32px rgba(53,45,40,.08);
   opacity:0;
-  transition:transform 1.2s var(--ease-slide), opacity .9s ease, box-shadow .7s ease;
+  will-change:transform, opacity;
+  transition:transform 1.15s var(--ease-slide), opacity .85s ease, box-shadow .7s ease;
 }
 
 .person-bride .person-photo {
-  transform:translateX(135px) scale(.92) rotate(3deg);
+  transform:translateX(140px) scale(.92) rotate(3deg);
 }
 
 .person-groom .person-photo {
-  transform:translateX(-135px) scale(.92) rotate(-3deg);
+  transform:translateX(-140px) scale(.92) rotate(-3deg);
 }
 
 .person-bride.is-shown .person-photo,
@@ -538,11 +540,11 @@ body.invitation-locked {
 }
 
 .person-bride.is-shown .person-photo {
-  animation:brideFloat 5.5s ease-in-out 1.25s infinite;
+  animation:brideFloat 5.5s ease-in-out 1.2s infinite;
 }
 
 .person-groom.is-shown .person-photo {
-  animation:groomFloat 5.5s ease-in-out 1.5s infinite;
+  animation:groomFloat 5.5s ease-in-out 1.45s infinite;
 }
 
 @keyframes brideFloat {
@@ -1296,20 +1298,21 @@ body.invitation-open .music-btn {
   }
 
   .opening {
-    padding:48px 20px 44px;
+    padding:56px 20px 44px;
   }
 
   .lily-corner-top-left {
-    top:2px;
-    left:-8px;
-    width:84px;
+    top:0;
+    left:-6px;
+    width:68px;
   }
 
   .verse {
     max-width:100%;
     font-size:18px;
     line-height:1.54;
-    margin:12px auto 10px;
+    margin:14px auto 10px;
+    padding:0 18px;
   }
 
   .rule {
@@ -1341,15 +1344,16 @@ body.invitation-open .music-btn {
   }
 
   .person-bride .person-photo {
-    transform:translateX(115px) scale(.92) rotate(3deg);
+    transform:translateX(120px) scale(.92) rotate(3deg);
   }
 
   .person-groom .person-photo {
-    transform:translateX(-115px) scale(.92) rotate(-3deg);
+    transform:translateX(-120px) scale(.92) rotate(-3deg);
   }
 
   .person-bride.is-shown .person-photo,
   .person-groom.is-shown .person-photo {
+    opacity:1;
     transform:translateX(0) scale(1) rotate(0deg);
   }
 
@@ -2083,7 +2087,7 @@ const observer = new IntersectionObserver(entries => {
 
   });
 
-},{threshold:0.04,rootMargin:'0px 0px -24px 0px'});
+},{threshold:0.02,rootMargin:'0px 0px 20px 0px'});
 
 const stepObserver = new IntersectionObserver(entries => {
 
@@ -2099,7 +2103,17 @@ const stepObserver = new IntersectionObserver(entries => {
 
   });
 
-},{threshold:0.18,rootMargin:'0px 0px -36px 0px'});
+},{threshold:0.02,rootMargin:'0px 0px 45px 0px'});
+
+function revealVisibleSteps() {
+  const vh = window.innerHeight || document.documentElement.clientHeight;
+  document.querySelectorAll('.couple-step:not(.is-shown)').forEach(el => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < vh - 20 && rect.bottom > 0) {
+      el.classList.add('is-shown');
+    }
+  });
+}
 
 document.querySelectorAll('.reveal').forEach(el => {
   observer.observe(el);
@@ -2108,6 +2122,8 @@ document.querySelectorAll('.reveal').forEach(el => {
 document.querySelectorAll('.couple-step').forEach(el => {
   stepObserver.observe(el);
 });
+
+window.addEventListener('scroll', revealVisibleSteps, { passive: true });
 
 /* =================================
    COPY
@@ -2289,6 +2305,8 @@ openButton.addEventListener('click',async function() {
           stepObserver.observe(step);
 
         });
+
+        revealVisibleSteps();
 
       });
 
