@@ -869,13 +869,13 @@ body.invitation-locked {
   margin:32px auto 0;
   display:grid;
   grid-template-columns:1fr 1fr;
-  grid-auto-rows:260px;
-  gap:11px;
+  gap:12px;
 }
 
 .gallery-item {
+  aspect-ratio:4 / 3;
   overflow:hidden;
-  background:#D8CFC2;
+  background:#E5DACB;
   opacity:0;
   transition:opacity .9s ease, transform 1.15s var(--ease-slide);
 }
@@ -899,23 +899,23 @@ body.invitation-locked {
 .gallery-section.visible .gallery-item:nth-child(4) {transition-delay:.52s}
 
 .gallery-item img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: var(--img-pos, center 12%);
-  transition: transform .9s var(--ease-slide);
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:var(--img-pos, center 12%);
+  transition:transform .9s var(--ease-slide);
 }
 
 .gallery-item:hover img {
-  transform:scale(1.05);
+  transform:scale(1.04);
 }
 
 /* =================================
-   TIMELINE
+   TIMELINE & DRESS PALETTE
 ================================= */
 
 .timeline {
-  max-width:540px;
+  max-width:520px;
   margin:34px auto 0;
   border-left:1px solid var(--line);
   padding-left:24px;
@@ -924,7 +924,7 @@ body.invitation-locked {
 
 .timeline-item {
   position:relative;
-  padding:0 0 24px;
+  padding:0 0 20px;
   opacity:0;
   transform:translateX(-48px);
   transition:opacity .8s ease, transform 1s var(--ease-slide);
@@ -963,23 +963,24 @@ body.invitation-locked {
 
 .timeline-title {
   font-family:var(--serif);
-  font-size:23px;
-  margin:3px 0;
+  font-size:22px;
+  margin:2px 0 3px;
   font-weight:500;
 }
 
 .timeline-desc {
   font-size:10.5px;
   color:var(--muted);
-  line-height:1.75;
+  line-height:1.65;
+  margin:0;
 }
 
 .note {
   background:var(--cream);
   padding:24px;
-  max-width:560px;
-  margin:42px auto 0;
-  text-align:left;
+  max-width:540px;
+  margin:40px auto 0;
+  text-align:center;
   opacity:0;
   transform:translateY(52px);
   transition:opacity .9s ease .22s, transform 1.1s var(--ease-slide) .22s;
@@ -993,15 +994,43 @@ body.invitation-locked {
 .note-title {
   font-family:var(--serif);
   font-size:24px;
-  margin:0 0 10px;
+  margin:0 0 6px;
 }
 
-.note ul {
-  padding-left:16px;
-  margin:0;
-  color:var(--muted);
+.palette-sub {
   font-size:10.5px;
-  line-height:1.95;
+  color:var(--muted);
+  margin:0 0 18px;
+}
+
+.palette-swatches {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:14px;
+}
+
+.swatch-item {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:6px;
+  min-width:66px;
+}
+
+.swatch-dot {
+  width:32px;
+  height:32px;
+  border-radius:50%;
+  border:1px solid rgba(53,45,40,.16);
+  box-shadow:0 4px 10px rgba(53,45,40,.06);
+}
+
+.swatch-name {
+  font-size:8.5px;
+  letter-spacing:1.2px;
+  text-transform:uppercase;
+  color:var(--ink);
 }
 
 /* =================================
@@ -1395,8 +1424,7 @@ body.invitation-open .music-btn {
 
   .gallery-grid {
     grid-template-columns:1fr 1fr;
-    grid-auto-rows:190px;
-    gap:8px;
+    gap:10px;
     margin-top:26px;
   }
 
@@ -1699,7 +1727,7 @@ body.invitation-open .music-btn {
 
       <div class="rule"></div>
 
-      <p class="venue-time">15.00 – 18.00 WIB</p>
+      <p class="venue-time">09.00 – 13.00 WIB</p>
 
       <a
         href="https://maps.google.com/?q=Kebin+Coffee+%26+Eatery+Bogor"
@@ -1729,25 +1757,23 @@ body.invitation-open .music-btn {
       Beberapa potongan cerita yang menjadi bagian dari perjalanan kami menuju hari istimewa.
     </p>
 
-   <div class="gallery-grid">
+    <div class="gallery-grid">
 
-  <div class="gallery-item" style="--img-pos: center 12%;">
-    <img src="Evi.JPG" alt="Evi">
-  </div>
+      <div class="gallery-item" style="--img-pos: center 12%;">
+        <img src="Evi.JPG" alt="Evi">
+      </div>
 
-  <div class="gallery-item" style="--img-pos: 22% 45%;">
-    <img src="1.jpeg" alt="Our first moment">
-  </div>
+      <div class="gallery-item" style="--img-pos: 35% 42%;">
+        <img src="1.jpeg" alt="Our first moment">
+      </div>
 
-  <div class="gallery-item" style="--img-pos: center 35%;">
-    <img src="2.jpeg" alt="Our memories">
-  </div>
+      <div class="gallery-item" style="--img-pos: center 45%;">
+        <img src="2.jpeg" alt="Our memories">
+      </div>
 
-  <div class="gallery-item" style="--img-pos: center 12%;">
-    <img src="rama.JPG" alt="Rama">
-  </div>
-
-</div>
+      <div class="gallery-item" style="--img-pos: center 12%;">
+        <img src="rama.JPG" alt="Rama">
+      </div>
 
     </div>
 
@@ -1768,62 +1794,70 @@ body.invitation-open .music-btn {
     <h2 class="section-title">Order of Events</h2>
 
     <p class="section-copy">
-      Perayaan sore yang hangat dan intim di Kebin Coffee & Eatery, Bogor. Mari merayakan langkah awal kami bersama.
+      Rangkaian acara pagi hingga siang di Kebin Coffee & Eatery, Bogor.
     </p>
 
     <div class="timeline">
 
       <div class="timeline-item">
-        <span class="timeline-time">14.45 WIB</span>
-        <h3 class="timeline-title">Guest Arrival</h3>
-        <p class="timeline-desc">
-          Kedatangan tamu undangan dan sambutan hangat di area acara.
-        </p>
+        <span class="timeline-time">09.00 WIB</span>
+        <h3 class="timeline-title">Akad Nikah</h3>
+        <p class="timeline-desc">Prosesi akad nikah dan doa restu.</p>
       </div>
 
       <div class="timeline-item">
-        <span class="timeline-time">15.00 WIB</span>
-        <h3 class="timeline-title">Wedding Reception</h3>
-        <p class="timeline-desc">
-          Rangkaian akad nikah yang khidmat dilanjutkan pembukaan acara resepsi sore.
-        </p>
+        <span class="timeline-time">10.00 WIB</span>
+        <h3 class="timeline-title">Reception</h3>
+        <p class="timeline-desc">Pembukaan dan penyambutan tamu.</p>
       </div>
 
       <div class="timeline-item">
-        <span class="timeline-time">15.45 WIB</span>
-        <h3 class="timeline-title">Meet & Greet</h3>
-        <p class="timeline-desc">
-          Silaturahmi santai, menikmati hidangan sore, dan berfoto bersama.
-        </p>
+        <span class="timeline-time">11.00 WIB</span>
+        <h3 class="timeline-title">Silaturahmi</h3>
+        <p class="timeline-desc">Ramah tamah dan santap bersama.</p>
       </div>
 
       <div class="timeline-item">
-        <span class="timeline-time">17.15 WIB</span>
-        <h3 class="timeline-title">Closing Moment</h3>
-        <p class="timeline-desc">
-          Ungkapan terima kasih dan penutupan rangkaian perayaan.
-        </p>
+        <span class="timeline-time">12.30 WIB</span>
+        <h3 class="timeline-title">Photo & Closing</h3>
+        <p class="timeline-desc">Sesi foto dan penutupan acara.</p>
       </div>
 
       <div class="timeline-item">
-        <span class="timeline-time">18.00 WIB</span>
-        <h3 class="timeline-title">End of Celebration</h3>
-        <p class="timeline-desc">
-          Akhir kebersamaan sore hari di Kebin Coffee & Eatery.
-        </p>
+        <span class="timeline-time">13.00 WIB</span>
+        <h3 class="timeline-title">End of Event</h3>
+        <p class="timeline-desc">Rangkaian acara selesai.</p>
       </div>
 
     </div>
 
     <div class="note note-with-cat">
 
-      <h3 class="note-title">A Little Note</h3>
+      <h3 class="note-title">Color Palette</h3>
+      <p class="palette-sub">Nuansa warna busana yang selaras untuk hari bahagia kami.</p>
 
-      <ul>
-        <li>Mohon hadir 15 menit sebelum acara dimulai.</li>
-        <li>Kenakan busana bernuansa earth tone atau warna netral seperti sage green, champagne, dusty rose, cream, dan cokelat.</li>
-        <li>Area parkir tersedia di sekitar lokasi acara. Silakan mengikuti arahan petugas saat tiba.</li>
-      </ul>
+      <div class="palette-swatches" aria-label="Palet warna busana">
+        <div class="swatch-item">
+          <span class="swatch-dot" style="background:#788476;"></span>
+          <span class="swatch-name">Sage</span>
+        </div>
+        <div class="swatch-item">
+          <span class="swatch-dot" style="background:#E6D7C3;"></span>
+          <span class="swatch-name">Champagne</span>
+        </div>
+        <div class="swatch-item">
+          <span class="swatch-dot" style="background:#C99E9B;"></span>
+          <span class="swatch-name">Dusty Rose</span>
+        </div>
+        <div class="swatch-item">
+          <span class="swatch-dot" style="background:#F6F2EB;"></span>
+          <span class="swatch-name">Cream</span>
+        </div>
+        <div class="swatch-item">
+          <span class="swatch-dot" style="background:#7B5E4B;"></span>
+          <span class="swatch-name">Cokelat</span>
+        </div>
+      </div>
 
       <img src="cat.png" alt="" aria-hidden="true" class="cat-accent">
 
@@ -2049,7 +2083,7 @@ if (guest) {
    COUNTDOWN
 ================================= */
 
-const targetDate = new Date('2028-09-10T15:00:00+07:00').getTime();
+const targetDate = new Date('2028-09-10T09:00:00+07:00').getTime();
 
 function updateCountdown() {
 
