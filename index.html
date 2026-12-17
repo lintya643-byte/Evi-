@@ -471,7 +471,7 @@ body.invitation-locked {
 }
 
 /* =================================
-   COUPLE & LDR JOURNEY (PER-ITEM SCROLL)
+   COUPLE & LDR JOURNEY (BRIDE FROM RIGHT, GROOM FROM LEFT)
 ================================= */
 
 .couple-section {
@@ -491,28 +491,20 @@ body.invitation-locked {
 
 .person {
   text-align:center;
-  opacity:0;
-  transition:transform 1.15s var(--ease-slide), opacity .95s ease;
 }
 
-.person-bride {
-  transform:translateX(-82px) rotate(-2.5deg);
+.person-name {
+  font-family:var(--serif);
+  font-size:clamp(27px,4vw,39px);
+  line-height:1.05;
+  margin:15px 0;
+  font-weight:500;
 }
 
-.person-groom {
-  transform:translateX(82px) rotate(2.5deg);
-}
-
-.person.is-shown.person-bride,
-.couple-section.visible .person.is-shown.person-bride {
-  opacity:1;
-  transform:translateX(0) rotate(0deg);
-}
-
-.person.is-shown.person-groom,
-.couple-section.visible .person.is-shown.person-groom {
-  opacity:1;
-  transform:translateX(0) rotate(0deg);
+.person-family {
+  font-size:11px;
+  line-height:2;
+  color:var(--muted);
 }
 
 .person-photo {
@@ -526,7 +518,24 @@ body.invitation-locked {
   border-radius:150px 150px 2px 2px;
   border:1px solid rgba(180,154,120,.45);
   box-shadow:0 14px 32px rgba(53,45,40,.08);
-  transition:transform .7s var(--ease-slide), box-shadow .7s ease;
+  opacity:0;
+  transition:transform 1.15s var(--ease-slide), opacity .95s ease, box-shadow .7s ease;
+}
+
+/* Bride photo slides from right */
+.person-bride .person-photo {
+  transform:translateX(92px) rotate(2deg);
+}
+
+/* Groom photo slides from left */
+.person-groom .person-photo {
+  transform:translateX(-92px) rotate(-2deg);
+}
+
+.person-bride.is-shown .person-photo,
+.person-groom.is-shown .person-photo {
+  opacity:1;
+  transform:translateX(0) rotate(0deg);
 }
 
 .person-photo img {
@@ -559,20 +568,6 @@ body.invitation-locked {
   transform:scale(1.05);
 }
 
-.person-name {
-  font-family:var(--serif);
-  font-size:clamp(27px,4vw,39px);
-  line-height:1.05;
-  margin:15px 0;
-  font-weight:500;
-}
-
-.person-family {
-  font-size:11px;
-  line-height:2;
-  color:var(--muted);
-}
-
 /* CENTER CONNECTOR ARROW */
 
 .couple-bridge {
@@ -586,8 +581,7 @@ body.invitation-locked {
   transition:opacity .9s ease .15s, transform 1s var(--ease-slide) .15s;
 }
 
-.couple-bridge.is-shown,
-.couple-section.visible .couple-bridge.is-shown {
+.couple-bridge.is-shown {
   opacity:1;
   transform:translateY(0) scale(1);
 }
@@ -645,8 +639,7 @@ body.invitation-locked {
   transition:opacity .95s ease .12s, transform 1.05s var(--ease-slide) .12s;
 }
 
-.ldr-ticket.is-shown,
-.couple-section.visible .ldr-ticket.is-shown {
+.ldr-ticket.is-shown {
   opacity:1;
   transform:translateY(0);
 }
@@ -1317,18 +1310,16 @@ body.invitation-open .music-btn {
     animation:arrowNudgeY 2.6s ease-in-out infinite;
   }
 
-  .person-bride {
-    transform:translateX(-64px) rotate(-2.5deg);
+  .person-bride .person-photo {
+    transform:translateX(76px) rotate(2deg);
   }
 
-  .person-groom {
-    transform:translateX(64px) rotate(2.5deg);
+  .person-groom .person-photo {
+    transform:translateX(-76px) rotate(-2deg);
   }
 
-  .person.is-shown.person-bride,
-  .couple-section.visible .person.is-shown.person-bride,
-  .person.is-shown.person-groom,
-  .couple-section.visible .person.is-shown.person-groom {
+  .person-bride.is-shown .person-photo,
+  .person-groom.is-shown .person-photo {
     transform:translateX(0) rotate(0deg);
   }
 
@@ -1408,7 +1399,7 @@ body.invitation-open .music-btn {
 
   .hero-guest-box,
   .hero-bottom,
-  .person,
+  .person-photo,
   .couple-bridge,
   .ldr-ticket,
   .countdown,
