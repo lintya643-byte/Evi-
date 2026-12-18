@@ -106,9 +106,9 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .envelope-flap{width:0;height:0;border-left:123px solid transparent;border-right:123px solid transparent;border-bottom:102px solid #DFD7C8;border-radius:4px;position:relative;z-index:1}
 .envelope-body{width:246px;height:122px;background:linear-gradient(160deg,#EAE3D6,#DFD6C7);border:1px solid var(--line);border-top:0;border-radius:0 0 8px 8px;position:relative;z-index:3;margin-top:-1px}
 .heart-doily-card{position:absolute;top:14px;left:50%;transform:translateX(-50%);width:186px;height:150px;background:var(--white);border:3px dotted #D4C8B6;border-radius:50% 50% 45% 45% / 42% 42% 58% 58%;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;box-shadow:0 6px 16px rgba(57,51,45,.06);text-align:center;padding:12px}
-.heart-doily-card span{font-family:var(--script);font-size:32px;line-height:1.05;color:var(--ink)}
-.photo-mat{position:absolute;top:192px;left:0;width:172px;padding:12px 10px;background:var(--white);border:1px solid var(--line);box-shadow:0 12px 26px rgba(57,51,45,.08);z-index:4}
-.photo-mat img{width:100%;height:208px;object-fit:cover;object-position:center top;border:1px solid #EAE3D7;background:var(--cream)}
+.heart-doily-card span{font-family:var(--script);font-size:clamp(22px,6.4vw,30px);line-height:1.08;color:var(--ink)}
+.photo-mat{position:absolute;top:192px;left:0;width:172px;height:232px;padding:12px 10px;background:var(--white);border:1px solid var(--line);box-shadow:0 12px 26px rgba(57,51,45,.08);z-index:4;display:flex;align-items:center;justify-content:center}
+.photo-mat img{width:100%;height:100%;object-fit:cover;object-position:center;border:1px solid #EAE3D7;background:var(--cream)}
 .wax-seal{position:absolute;top:174px;left:70px;width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#D9B9B4,var(--rose));box-shadow:0 4px 10px rgba(57,51,45,.16),inset 0 0 6px rgba(57,51,45,.14);z-index:6;display:flex;align-items:center;justify-content:center;color:var(--white);font-family:var(--serif);font-size:12.5px;font-weight:600;letter-spacing:.5px}
 .date-doily{position:absolute;top:155px;right:0;width:184px;min-height:200px;background:var(--cream);border:4px dotted var(--line);border-radius:18px;box-shadow:0 10px 22px rgba(57,51,45,.05);z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 14px;text-align:center}
 .date-doily .d-num,.date-doily .d-mon,.date-doily .d-year{font-family:var(--serif);color:var(--ink);letter-spacing:2px;line-height:1.15}
@@ -145,7 +145,7 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .gallery-section.visible .gallery-item:nth-child(2){transition-delay:.18s}
 .gallery-section.visible .gallery-item:nth-child(3){transition-delay:.28s}
 .gallery-section.visible .gallery-item:nth-child(4){transition-delay:.38s}
-.gallery-item img{width:100%;height:100%;object-fit:cover;object-position:var(--img-pos,center 14%);transition:transform 1.2s var(--ease)}
+.gallery-item img{width:100%;height:100%;object-fit:cover;object-position:var(--img-pos,center 16%);transition:transform 1.2s var(--ease)}
 .gallery-item:hover img{transform:scale(1.05)}
 
 /* TIMELINE & PALETTE */
@@ -255,10 +255,9 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
   .envelope-wrapper{width:214px}
   .envelope-flap{border-left-width:107px;border-right-width:107px;border-bottom-width:88px}
   .envelope-body{width:214px;height:106px}
-  .heart-doily-card{width:162px;height:132px;top:12px}
-  .heart-doily-card span{font-size:28px}
-  .photo-mat{top:168px;width:150px;padding:10px 8px}
-  .photo-mat img{height:180px}
+  .heart-doily-card{width:172px;height:142px;top:10px;padding:10px 8px}
+  .heart-doily-card span{font-size:23px}
+  .photo-mat{top:168px;width:150px;height:186px;padding:10px 8px}
   .wax-seal{top:152px;left:59px;width:32px;height:32px;font-size:11px}
   .date-doily{top:138px;width:162px;min-height:176px;padding:16px 10px}
   .date-doily .d-num{font-size:30px}
@@ -359,8 +358,8 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
   <p class="section-copy">Beberapa potongan cerita yang menjadi bagian dari perjalanan kami menuju hari istimewa.</p>
   <div class="gallery-grid">
     <div class="gallery-item" style="--img-pos:center 14%"><img src="Evi.JPG" alt="Evi" loading="lazy"></div>
-    <div class="gallery-item" style="--img-pos:18% 45%"><img src="1.jpeg" alt="Momen bersama" loading="lazy"></div>
-    <div class="gallery-item" style="--img-pos:center 42%"><img src="2.jpeg" alt="Kenangan bersama" loading="lazy"></div>
+    <div class="gallery-item" style="--img-pos:center 18%"><img src="1.jpeg" alt="Momen bersama" loading="lazy"></div>
+    <div class="gallery-item" style="--img-pos:center 22%"><img src="2.jpeg" alt="Kenangan bersama" loading="lazy"></div>
     <div class="gallery-item" style="--img-pos:center 14%"><img src="rama.JPG" alt="Rama" loading="lazy"></div>
   </div>
 </div></section>
