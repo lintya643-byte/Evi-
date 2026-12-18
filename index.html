@@ -16,13 +16,11 @@
   --ink:#39332D;
   --muted:#82796D;
   --sage:#7B8777;
+  --sage-deep:#5F6C5C;
+  --rose:#B88B85;
   --line:#DCD2C3;
   --champagne:#B49B79;
-  --forest-dark:#1f4d36;
-  --forest-mid:#2f6b47;
-  --cream-card:#f6eed9;
-  --gold-text:#c29b38;
-  --wax-red:#8b3a2b;
+  --cream-card:#F6EFE3;
   --serif:'Cormorant Garamond',serif;
   --sans:'DM Sans',sans-serif;
   --script:'Great Vibes',cursive;
@@ -114,36 +112,36 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .ticket-stub{padding:12px 18px;border-top:1px dashed var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:7px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
 .ticket-stub strong{color:var(--ink);font-weight:500}
 
-/* SAVE THE DATE (AMPLOP HIJAU & KREM RENDA) */
+/* SAVE THE DATE (SELARAS SAGE, DUSTY ROSE & CREAM) */
 .date-section{background:var(--paper);padding:85px 24px 0;overflow:hidden}
 .std-stage{position:relative;width:100%;max-width:390px;min-height:455px;margin:28px auto 34px;opacity:0;transform:translateY(24px);transition:opacity .95s ease,transform 1.1s var(--ease)}
 .date-section.visible .std-stage{opacity:1;transform:translateY(0)}
 
-.envelope-wrapper{position:relative;width:250px;margin:0 auto;z-index:2;filter:drop-shadow(0 12px 24px rgba(31,77,54,.18))}
-.envelope-flap{width:0;height:0;border-left:125px solid transparent;border-right:125px solid transparent;border-bottom:105px solid var(--forest-dark);border-radius:6px;position:relative;z-index:1}
-.envelope-body{width:250px;height:125px;background:linear-gradient(160deg,var(--forest-mid),var(--forest-dark));border-radius:0 0 10px 10px;position:relative;z-index:3;margin-top:-1px}
-.heart-doily-card{position:absolute;top:14px;left:50%;transform:translateX(-50%);width:190px;height:152px;background:#fffdf9;border:4px dotted #e7dcc8;border-radius:50% 50% 45% 45% / 42% 42% 58% 58%;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;box-shadow:0 6px 16px rgba(0,0,0,.08);text-align:center;padding:12px}
+.envelope-wrapper{position:relative;width:250px;margin:0 auto;z-index:2;filter:drop-shadow(0 12px 24px rgba(57,51,45,.14))}
+.envelope-flap{width:0;height:0;border-left:125px solid transparent;border-right:125px solid transparent;border-bottom:105px solid var(--sage-deep);border-radius:6px;position:relative;z-index:1}
+.envelope-body{width:250px;height:125px;background:linear-gradient(160deg,var(--sage),var(--sage-deep));border-radius:0 0 10px 10px;position:relative;z-index:3;margin-top:-1px}
+.heart-doily-card{position:absolute;top:14px;left:50%;transform:translateX(-50%);width:190px;height:152px;background:var(--white);border:4px dotted var(--line);border-radius:50% 50% 45% 45% / 42% 42% 58% 58%;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;box-shadow:0 6px 16px rgba(57,51,45,.07);text-align:center;padding:12px}
 .heart-doily-card span{font-family:var(--script);font-size:32px;line-height:1.05;color:var(--ink)}
 
-.photo-mat{position:absolute;top:195px;left:0;width:175px;padding:14px 12px;background:var(--forest-mid);box-shadow:0 12px 28px rgba(0,0,0,.16);z-index:4}
-.photo-mat img{width:100%;height:212px;object-fit:cover;object-position:center top;display:block;border:2px solid #fff;background:#234131}
+.photo-mat{position:absolute;top:195px;left:0;width:175px;padding:14px 12px;background:var(--sage);box-shadow:0 12px 28px rgba(57,51,45,.14);z-index:4}
+.photo-mat img{width:100%;height:212px;object-fit:cover;object-position:center top;display:block;border:2px solid var(--white);background:var(--cream)}
 
-.wax-seal{position:absolute;top:176px;left:72px;width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#b55442,var(--wax-red));box-shadow:0 4px 10px rgba(0,0,0,.25),inset 0 0 6px rgba(0,0,0,.2);z-index:6;display:flex;align-items:center;justify-content:center;color:#f3d6c8;font-family:var(--serif);font-size:13px;font-weight:600;letter-spacing:.5px}
+.wax-seal{position:absolute;top:176px;left:72px;width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#CFA7A2,var(--rose));box-shadow:0 4px 10px rgba(57,51,45,.2),inset 0 0 6px rgba(57,51,45,.18);z-index:6;display:flex;align-items:center;justify-content:center;color:var(--white);font-family:var(--serif);font-size:13px;font-weight:600;letter-spacing:.5px}
 
-.date-doily{position:absolute;top:155px;right:0;width:185px;min-height:205px;background:var(--cream-card);border:5px dotted #e3d5b8;border-radius:22px;box-shadow:0 10px 24px rgba(0,0,0,.08);z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 14px;text-align:center}
-.date-doily .d-num,.date-doily .d-mon,.date-doily .d-year{font-family:var(--serif);color:#4f4a3c;letter-spacing:2px;line-height:1.15}
+.date-doily{position:absolute;top:155px;right:0;width:185px;min-height:205px;background:var(--cream-card);border:5px dotted var(--line);border-radius:22px;box-shadow:0 10px 24px rgba(57,51,45,.07);z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 14px;text-align:center}
+.date-doily .d-num,.date-doily .d-mon,.date-doily .d-year{font-family:var(--serif);color:var(--ink);letter-spacing:2px;line-height:1.15}
 .date-doily .d-num{font-size:32px;font-weight:600}
-.date-doily .d-mon{font-size:24px;text-transform:uppercase}
-.date-doily .d-year{font-size:22px}
+.date-doily .d-mon{font-size:24px;text-transform:uppercase;color:var(--muted)}
+.date-doily .d-year{font-size:22px;color:var(--muted)}
 
-.couple-script{position:absolute;bottom:8px;right:6px;z-index:6;text-align:right;font-family:var(--script);font-size:46px;line-height:.92;color:var(--gold-text);text-shadow:0 2px 10px rgba(255,255,255,.85)}
+.couple-script{position:absolute;bottom:8px;right:6px;z-index:6;text-align:right;font-family:var(--script);font-size:46px;line-height:.92;color:var(--champagne);text-shadow:0 2px 10px rgba(251,249,244,.9)}
 
-/* COUNTDOWN BANNER (PIL HIJAU TUA) */
-.countdown-banner{width:100%;margin:16px 0 0;padding:28px 18px;background:linear-gradient(135deg,#2b633c,#1f4d36 55%,#37784b);border-top:2px solid rgba(255,255,255,.22);border-bottom:2px solid rgba(255,255,255,.22);display:flex;justify-content:center;gap:10px;box-shadow:0 10px 26px rgba(31,77,54,.2);opacity:0;transform:translateY(18px);transition:opacity .9s ease .1s,transform 1s var(--ease) .1s}
+/* COUNTDOWN BANNER (SELARAS SAGE & CREAM) */
+.countdown-banner{width:100%;margin:16px 0 0;padding:28px 18px;background:linear-gradient(135deg,#6E7A6A,var(--sage-deep) 55%,#7B8777);border-top:1px solid rgba(251,249,244,.45);border-bottom:1px solid rgba(251,249,244,.45);display:flex;justify-content:center;gap:10px;box-shadow:0 10px 24px rgba(57,51,45,.12);opacity:0;transform:translateY(18px);transition:opacity .9s ease .1s,transform 1s var(--ease) .1s}
 .date-section.visible .countdown-banner{opacity:1;transform:translateY(0)}
-.cd-pill{flex:1;max-width:86px;padding:15px 8px;border-radius:26px;background:rgba(20,56,34,.72);border:1px solid rgba(255,255,255,.16);text-align:center;color:#fff;backdrop-filter:blur(4px)}
-.count-number{display:block;font-family:var(--serif);font-size:clamp(28px,5vw,34px);font-weight:600;line-height:1;margin-bottom:5px;color:#fff}
-.count-label{display:block;font-size:10px;font-weight:400;letter-spacing:.7px;color:rgba(255,255,255,.9)}
+.cd-pill{flex:1;max-width:86px;padding:15px 8px;border-radius:26px;background:rgba(251,249,244,.16);border:1px solid rgba(251,249,244,.32);text-align:center;color:var(--white);backdrop-filter:blur(4px)}
+.count-number{display:block;font-family:var(--serif);font-size:clamp(28px,5vw,34px);font-weight:600;line-height:1;margin-bottom:5px;color:var(--white)}
+.count-label{display:block;font-size:10px;font-weight:400;letter-spacing:.7px;color:rgba(251,249,244,.92)}
 
 /* VENUE CARD */
 .venue-wrap{padding:0 24px 85px;background:var(--paper)}
@@ -385,7 +383,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
   </div>
 </section>
 
-<!-- SAVE THE DATE & COUNTDOWN (GAYA AMPLOP HIJAU & KREM RENDA) -->
+<!-- SAVE THE DATE & COUNTDOWN (SELARAS SAGE, DUSTY ROSE & CREAM) -->
 <section class="date-section center reveal" id="save-the-date">
   <div class="container">
     <p class="eyebrow">Save The Date</p>
@@ -418,7 +416,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
     </div>
   </div>
 
-  <!-- COUNTDOWN BANNER HIJAU TUA -->
+  <!-- COUNTDOWN BANNER SAGE & CREAM -->
   <div class="countdown-banner" aria-label="Hitung mundur pernikahan">
     <div class="cd-pill"><span id="days" class="count-number">00</span><span class="count-label">Hari</span></div>
     <div class="cd-pill"><span id="hours" class="count-number">00</span><span class="count-label">Jam</span></div>
