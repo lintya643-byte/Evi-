@@ -771,9 +771,11 @@ async function copyText(id,button){
 const SCRIPT_URL='https://script.google.com/macros/s/AKfycbwxVKIcY9K3LOGW8mqCBp_c6yezPGdRfl7pHgrwtUhl7jqBbFYP6htzsiZ-X1M9XX4x/exec';
 const form=document.getElementById('rsvp-form');
 const submitBtn=document.getElementById('submit-btn');
-form.addEventListener('submit',async event=>{
+
+form.addEventListener('submit',event=>{
   event.preventDefault();
   if(!form.reportValidity())return;
+
   const guestId='ER-'+Date.now().toString(36).toUpperCase().slice(-6);
   const selectedSession=sesiSelect?sesiSelect.value:'';
   const payload={
@@ -783,32 +785,60 @@ form.addEventListener('submit',async event=>{
     status:document.getElementById('kehadiran').value,
     doa:document.getElementById('ucapan').value.trim()
   };
+
   if(!SCRIPT_URL){
     alert('URL RSVP belum dikonfigurasi.');
     return;
   }
+
   submitBtn.disabled=true;
   submitBtn.textContent='Mengirim...';
-  try{
-    await fetch(SCRIPT_URL,{
-      method:'POST',
-      mode:'no-cors',
-      redirect:'follow',
-      headers:{'Content-Type':'text/plain;charset=utf-8'},
-      body:JSON.stringify(payload)
-    });
+
+  const frameName='rsvp-target-frame';
+  let frame=document.getElementById(frameName);
+  if(!frame){
+    frame=document.createElement('iframe');
+    frame.name=frameName;
+    frame.id=frameName;
+    frame.style.display='none';
+    document.body.appendChild(frame);
+  }
+
+  const tempForm=document.createElement('form');
+  tempForm.method='POST';
+  tempForm.action=SCRIPT_URL;
+  tempForm.target=frameName;
+  tempForm.style.display='none';
+
+  const fields={
+    payload:JSON.stringify(payload),
+    id_unik:payload.id_unik,
+    nama:payload.nama,
+    sesi:payload.sesi,
+    status:payload.status,
+    doa:payload.doa
+  };
+
+  Object.entries(fields).forEach(([key,val])=>{
+    const input=document.createElement('input');
+    input.type='hidden';
+    input.name=key;
+    input.value=val;
+    tempForm.appendChild(input);
+  });
+
+  document.body.appendChild(tempForm);
+  tempForm.submit();
+  tempForm.remove();
+
+  window.setTimeout(()=>{
     document.getElementById('guest-session-text').textContent=selectedSession;
     document.getElementById('guest-id-text').textContent=guestId;
     document.getElementById('guest-qr').src='https://api.qrserver.com/v1/create-qr-code/?size=200x200&data='+encodeURIComponent(guestId+'|'+selectedSession);
     document.getElementById('rsvp-success').hidden=false;
     form.hidden=true;
     document.getElementById('rsvp-success').scrollIntoView({behavior:'smooth',block:'center'});
-  }catch(error){
-    console.error('RSVP submit error:',error);
-    alert('Pengiriman gagal. Silakan periksa koneksi internet dan coba kembali.');
-    submitBtn.disabled=false;
-    submitBtn.textContent='Send Confirmation';
-  }
+  },1000);
 });
 /* OPEN INVITATION & MUSIC */
 const audio=document.getElementById('bg-music');
