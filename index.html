@@ -794,52 +794,28 @@ form.addEventListener('submit',event=>{
   submitBtn.disabled=true;
   submitBtn.textContent='Mengirim...';
 
-  const frameName='rsvp-target-frame';
-  let frame=document.getElementById(frameName);
-  if(!frame){
-    frame=document.createElement('iframe');
-    frame.name=frameName;
-    frame.id=frameName;
-    frame.style.display='none';
-    document.body.appendChild(frame);
-  }
+    const formData = new URLSearchParams();
+  formData.append('payload', JSON.stringify(payload));
+  formData.append('id_unik', payload.id_unik);
+  formData.append('nama', payload.nama);
+  formData.append('sesi', payload.sesi);
+  formData.append('status', payload.status);
+  formData.append('doa', payload.doa);
 
-  const tempForm=document.createElement('form');
-  tempForm.method='POST';
-  tempForm.action=SCRIPT_URL;
-  tempForm.target=frameName;
-  tempForm.style.display='none';
-
-  const fields={
-    payload:JSON.stringify(payload),
-    id_unik:payload.id_unik,
-    nama:payload.nama,
-    sesi:payload.sesi,
-    status:payload.status,
-    doa:payload.doa
-  };
-
-  Object.entries(fields).forEach(([key,val])=>{
-    const input=document.createElement('input');
-    input.type='hidden';
-    input.name=key;
-    input.value=val;
-    tempForm.appendChild(input);
+  fetch(SCRIPT_URL, {
+    method: 'POST',
+    mode: 'no-cors',
+    body: formData
+  })
+  .catch(() => {})
+  .finally(() => {
+    document.getElementById('guest-session-text').textContent = selectedSession;
+    document.getElementById('guest-id-text').textContent = guestId;
+    document.getElementById('guest-qr').src = 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=' + encodeURIComponent(guestId + '|' + selectedSession);
+    document.getElementById('rsvp-success').hidden = false;
+    form.hidden = true;
+    document.getElementById('rsvp-success').scrollIntoView({ behavior: 'smooth', block: 'center' });
   });
-
-  document.body.appendChild(tempForm);
-  tempForm.submit();
-  window.setTimeout(()=>tempForm.remove(),1500);
-
-  window.setTimeout(()=>{
-    document.getElementById('guest-session-text').textContent=selectedSession;
-    document.getElementById('guest-id-text').textContent=guestId;
-    document.getElementById('guest-qr').src='https://api.qrserver.com/v1/create-qr-code/?size=200x200&data='+encodeURIComponent(guestId+'|'+selectedSession);
-    document.getElementById('rsvp-success').hidden=false;
-    form.hidden=true;
-    document.getElementById('rsvp-success').scrollIntoView({behavior:'smooth',block:'center'});
-  },1000);
-});
 /* OPEN INVITATION & MUSIC */
 const audio=document.getElementById('bg-music');
 const musicBtn=document.getElementById('music-toggle');
