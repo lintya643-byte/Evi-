@@ -829,7 +829,7 @@ form.addEventListener('submit',event=>{
 
   document.body.appendChild(tempForm);
   tempForm.submit();
-  tempForm.remove();
+  window.setTimeout(()=>tempForm.remove(),1500);
 
   window.setTimeout(()=>{
     document.getElementById('guest-session-text').textContent=selectedSession;
