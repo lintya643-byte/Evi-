@@ -52,18 +52,18 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .hero{position:fixed;inset:0;z-index:100;width:100%;height:100vh;height:100svh;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:35px 24px;overflow:hidden;background:#342E29;color:var(--white);transition:opacity 1s ease,transform 1.25s cubic-bezier(.77,0,.18,1),visibility 1s}
 .hero.is-opening{transform:scale(1.04) translateY(-100%);opacity:0;pointer-events:none}
 .hero.is-hidden{visibility:hidden;pointer-events:none}
-.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;filter:brightness(.82) saturate(.85);animation:cinematicZoom 18s ease both}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;filter:brightness(.94) saturate(.92);animation:cinematicZoom 18s ease both}
 @keyframes cinematicZoom{from{transform:scale(1.14)}to{transform:scale(1)}}
-.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,21,18,.12),rgba(24,21,18,.15) 48%,rgba(24,21,18,.82) 100%)}
-.hero-grain{position:absolute;inset:0;opacity:.14;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");mix-blend-mode:soft-light}
-.hero-frame{position:absolute;inset:18px;border:1px solid rgba(255,255,255,.3);pointer-events:none;opacity:0;animation:fadeIn 1.8s ease .5s forwards}
-.hero-content{position:relative;z-index:2;width:100%;max-width:600px;height:100%;margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:18px;padding-bottom:clamp(46px,8vh,76px)}
-.hero-guest-box{padding:13px 26px;background:rgba(24,21,18,.34);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.22);opacity:0;animation:fadeUp 1.2s var(--ease) .35s forwards}
-.guest-label{color:#E9E0D3;font-size:8px;letter-spacing:3px;text-transform:uppercase;margin:0 0 6px}
-.hero #guest-name{color:#fff;font-family:var(--serif);font-size:clamp(22px,5vw,28px);font-weight:500;line-height:1.2;margin:0;overflow-wrap:anywhere;text-shadow:0 2px 15px #0009}
-.hero-session-tag{color:#DEC3BF;font-size:8px;letter-spacing:2px;text-transform:uppercase;margin:6px 0 0}
-.hero-bottom{margin-top:2px;background:rgba(95,109,91,.38);backdrop-filter:blur(9px);border:1px solid rgba(255,255,255,.75);color:white;padding:14px 34px;font-size:8px;letter-spacing:3px;text-transform:uppercase;opacity:0;animation:fadeUp 1s var(--ease) .55s forwards;transition:background .35s,color .35s,letter-spacing .35s}
-.hero-bottom:hover{background:var(--white);color:var(--sage);letter-spacing:4px}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,21,18,.04),rgba(24,21,18,.06) 56%,rgba(24,21,18,.48) 100%)}
+.hero-grain{position:absolute;inset:0;opacity:.08;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");mix-blend-mode:soft-light}
+.hero-frame{position:absolute;inset:18px;border:1px solid rgba(255,255,255,.22);pointer-events:none;opacity:0;animation:fadeIn 1.8s ease .5s forwards}
+.hero-content{position:relative;z-index:2;width:100%;max-width:340px;height:100%;margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:10px;padding-bottom:clamp(32px,6.5vh,56px)}
+.hero-guest-box{width:100%;max-width:255px;padding:8px 16px;background:rgba(24,21,18,.44);backdrop-filter:blur(5px);border:1px solid rgba(255,255,255,.26);opacity:0;animation:fadeUp 1.2s var(--ease) .35s forwards}
+.guest-label{color:#E9E0D3;font-size:7px;letter-spacing:2.4px;text-transform:uppercase;margin:0 0 3px}
+.hero #guest-name{color:#fff;font-family:var(--serif);font-size:clamp(17px,4vw,21px);font-weight:500;line-height:1.15;margin:0;overflow-wrap:anywhere;text-shadow:0 2px 12px #0009}
+.hero-session-tag{color:#DEC3BF;font-size:7px;letter-spacing:1.8px;text-transform:uppercase;margin:4px 0 0}
+.hero-bottom{margin-top:0;background:rgba(95,109,91,.55);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.78);color:white;padding:9px 22px;font-size:7px;letter-spacing:2.5px;text-transform:uppercase;opacity:0;animation:fadeUp 1s var(--ease) .55s forwards;transition:background .35s,color .35s,letter-spacing .35s}
+.hero-bottom:hover{background:var(--white);color:var(--sage);letter-spacing:3.2px}
 .hero-bottom:disabled{opacity:.5;cursor:wait}
 @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 @keyframes fadeIn{to{opacity:1}}
@@ -269,6 +269,9 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
 .section-copy{font-size:11px;line-height:1.98}
 .hero{padding:28px 18px}
 .hero-frame{inset:12px}
+.hero-content{max-width:300px;gap:9px;padding-bottom:clamp(28px,6vh,48px)}
+.hero-guest-box{max-width:225px;padding:7px 14px}
+.hero-bottom{padding:8px 18px}
 .couple-grid{grid-template-columns:1fr;gap:16px;margin-top:42px}
 .person-name,.person-family{min-height:auto}
 .couple-bridge{margin:0;gap:2px}
