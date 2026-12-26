@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F5F1E9">
-<meta name="description" content="Undangan pernikahan Evi & Rama, Saturday, 9 September 2028 di Kebin Coffee & Eatery, Bubulak, Bogor Barat, Kota Bogor.">
+<meta name="description" content="Undangan pernikahan Evi & Rama, Sabtu, 9 September 2028 di Kebin Coffee & Eatery, Bubulak, Bogor Barat, Kota Bogor.">
 <title>The Wedding Celebration of Evi &amp; Rama</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -435,13 +435,13 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
       <h3 class="venue-name">Kebin Coffee &amp; Eatery</h3>
       <p class="venue-address">
         Bubulak, Bogor Barat, Kota Bogor, Jawa Barat
-        <span class="venue-meta">Saturday, 9 September 2028</span>
+        <span class="venue-meta">Sabtu, 9 September 2028</span>
       </p>
       <p class="section-copy">Kami menyiapkan dua sesi perayaan untuk menyambut keluarga inti, keluarga besar, dan sahabat dalam suasana penuh kehangatan.</p>
       <div class="sessions-grid">
         <div class="session-card" id="session-card-akad">
           <span class="session-badge">Sesi 1 · Khusus Keluarga Inti</span>
-          <h4 class="session-title">Akad Nikah &amp; Ramah Tamah</h4>
+          <h4 class="session-title">Akad Nikah</h4>
           <p class="session-time">09.00 – 10.10 WIB</p>
           <p class="session-note">Mengawali hari istimewa melalui prosesi akad nikah, dilanjutkan dengan ramah tamah bersama keluarga inti.</p>
         </div>
@@ -529,7 +529,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
     <p class="timeline-note">Susunan waktu dapat menyesuaikan dengan jalannya acara.</p>
     <div class="note">
       <h3 class="note-title">Color Palette</h3>
-      <p class="palette-sub">Kami mengundang para tamu untuk mengenakan busana dengan nuansa warna berikut agar selaras dengan suasana perayaan.</p>
+      <p class="palette-sub">Sebagai inspirasi busana, kami mengundang Anda untuk memilih warna-warna lembut berikut.</p>
       <div class="palette-swatches" aria-label="Palet warna busana">
         <div class="swatch-item"><span class="swatch-dot" style="background:#7B8777"></span><span class="swatch-name">Sage</span></div>
         <div class="swatch-item"><span class="swatch-dot" style="background:#C9A5A0"></span><span class="swatch-name">Dusty Rose</span></div>
@@ -565,7 +565,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
   <div class="container center">
     <p class="eyebrow">Kindly RSVP</p>
     <h2 class="section-title">RSVP</h2>
-    <p class="section-copy">Mohon kesediaan Anda untuk mengisi formulir konfirmasi kehadiran berikut.</p>
+    <p class="section-copy">Kehadiran Anda merupakan kebahagiaan bagi kami. Mohon konfirmasikan kehadiran melalui formulir berikut.</p>
     <form id="rsvp-form" class="rsvp-form">
       <div class="form-group">
         <label for="nama">Nama Lengkap</label>
@@ -575,7 +575,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
         <label for="sesi">Sesi Kehadiran</label>
         <select id="sesi" name="sesi" required>
           <option value="" disabled selected>Pilih sesi</option>
-          <option value="Sesi 1: Akad Nikah & Ramah Tamah">Sesi 1 · Akad Nikah &amp; Ramah Tamah (09.00–10.10 WIB)</option>
+          <option value="Sesi 1: Akad Nikah">Sesi 1 · Akad Nikah (09.00–10.10 WIB)</option>
           <option value="Sesi 2: Silaturahmi & Jamuan">Sesi 2 · Silaturahmi &amp; Jamuan (10.15–13.00 WIB)</option>
         </select>
       </div>
@@ -594,10 +594,9 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
       <button type="submit" id="submit-btn" class="submit-btn">Kirim Konfirmasi</button>
     </form>
     <div id="rsvp-success" class="success-box" hidden>
-      <p class="eyebrow">Thank You</p>
+      <p class="eyebrow">Bukti Registrasi</p>
       <h3 class="success-title">Konfirmasi Diterima</h3>
       <p id="guest-session-text" class="success-session"></p>
-      <p class="section-copy">Terima kasih atas doa, ucapan, dan kesediaan Anda menjadi bagian dari hari istimewa kami.</p>
       <p style="font-size:10px;margin-top:25px">Guest ID</p>
       <p id="guest-id-text" class="guest-code"></p>
       <img id="guest-qr" class="guest-qr" alt="QR Code Tamu">
@@ -609,7 +608,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
 <footer class="footer">
   <p class="eyebrow" style="color:#C3B29E">Forever &amp; Always</p>
   <h2 class="footer-title">Evi &amp; Rama</h2>
-  <p class="footer-copy">Dengan penuh cinta dan rasa syukur, kami menantikan kehadiran Anda untuk merayakan awal perjalanan baru kami.</p>
+  <p class="footer-copy">Terima kasih telah menjadi bagian dari perjalanan dan kebahagiaan kami. Doa baik Anda akan selalu menjadi kenangan berharga bagi kami.</p>
   <div class="rule"></div>
   <p class="footer-names">Evi &amp; Rama</p>
   <p class="footer-date">09.09.2028</p>
@@ -636,7 +635,7 @@ const sesiSelect=document.getElementById('sesi');
 const akadCard=document.getElementById('session-card-akad');
 const mingleCard=document.getElementById('session-card-mingle');
 if(sessionParam==='akad'||sessionParam==='1'||sessionParam==='keluarga'){
-  sesiSelect.value='Sesi 1: Akad Nikah & Ramah Tamah';
+  sesiSelect.value='Sesi 1: Akad Nikah';
   akadCard.classList.add('is-highlighted');
   heroSessionTag.textContent='Sesi 1 · Khusus Keluarga Inti';
   heroSessionTag.hidden=false;
