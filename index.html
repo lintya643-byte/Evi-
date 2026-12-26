@@ -21,12 +21,12 @@ button{cursor:pointer}
 ::selection{background:#D9C9B5;color:var(--ink)}
 html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:100%;overscroll-behavior:none}
 .container{max-width:1000px;margin:auto;position:relative;z-index:2}
-.eyebrow{font-size:8px;letter-spacing:3px;text-transform:uppercase;color:var(--sage);font-weight:600;margin:0}
+.eyebrow{font-size:8.5px;letter-spacing:3.2px;text-transform:uppercase;color:var(--sage);font-weight:600;margin:0}
 .center{text-align:center}
-.section{padding:100px 24px}
-.section-title{font-family:var(--serif);font-size:clamp(39px,6vw,57px);line-height:.98;font-weight:400;margin:15px 0 0;letter-spacing:-.8px}
-.section-copy{max-width:440px;margin:15px auto 0;font-size:11px;line-height:2;color:var(--muted)}
-.rule{width:44px;height:1px;background:var(--champagne);margin:24px auto}
+.section{padding:112px 24px}
+.section-title{font-family:var(--serif);font-size:clamp(40px,5.8vw,58px);line-height:1.02;font-weight:400;margin:16px 0 0;letter-spacing:-.7px}
+.section-copy{max-width:455px;margin:16px auto 0;font-size:11.5px;line-height:2.05;color:var(--muted)}
+.rule{width:46px;height:1px;background:var(--champagne);margin:28px auto}
 /* COVER */
 .hero-spacer{height:100svh}
 .hero-spacer.is-collapsed{height:0}
@@ -49,26 +49,26 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 @keyframes fadeIn{to{opacity:1}}
 /* OPENING */
-.opening{position:relative;min-height:100svh;padding:110px 24px;background:var(--paper);display:flex;flex-direction:column;justify-content:center;align-items:center;overflow:hidden}
+.opening{position:relative;min-height:100svh;padding:120px 24px;background:var(--paper);display:flex;flex-direction:column;justify-content:center;align-items:center;overflow:hidden}
 .opening>*:not(.lily-corner-top-left):not(.lily-corner-top-right){position:relative;z-index:2}
 .lily-corner-top-left,.lily-corner-top-right{position:absolute;top:0;width:clamp(75px,12vw,110px);height:auto;pointer-events:none;opacity:0;z-index:1;transition:opacity 1s ease,transform 1.2s var(--ease)}
 .lily-corner-top-left{left:-6px;transform:scaleX(-1) translate(-25px,-20px)}
 .lily-corner-top-right{right:-6px;transform:translate(25px,-20px)}
 .opening.visible .lily-corner-top-left{opacity:.68;transform:scaleX(-1) translate(0,0)}
 .opening.visible .lily-corner-top-right{opacity:.68;transform:translate(0,0)}
-.verse{font-family:var(--serif);font-style:italic;font-size:clamp(20px,3vw,27px);line-height:1.65;max-width:620px;margin:30px auto 18px;padding:0 12px}
-.verse-ref{font-size:8px;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);margin:0}
+.verse{font-family:var(--serif);font-style:italic;font-size:clamp(21px,3vw,28px);line-height:1.72;max-width:620px;margin:32px auto 18px;padding:0 12px}
+.verse-ref{font-size:8.5px;letter-spacing:2.6px;text-transform:uppercase;color:var(--muted);margin:0}
 /* COUPLE */
-.couple-section{background:var(--cream);padding:105px 24px;overflow:hidden}
+.couple-section{background:var(--cream);padding:116px 24px;overflow:hidden}
 .lace-textured{position:relative;overflow:hidden}
 .lace-textured:before{content:'';position:absolute;inset:0;background:url('background.JPG') center/cover no-repeat;opacity:.10;pointer-events:none;z-index:0}
 .lace-textured>*{position:relative;z-index:1}
-.couple-grid{max-width:850px;margin:55px auto 0;display:grid;grid-template-columns:1fr 110px 1fr;align-items:center;gap:24px}
+.couple-grid{max-width:860px;margin:60px auto 0;display:grid;grid-template-columns:1fr 110px 1fr;align-items:center;gap:26px}
 .person{text-align:center}
-.person-name{font-family:var(--serif);font-size:clamp(26px,3.5vw,36px);line-height:1.08;margin:17px 0 9px;font-weight:500}
-.person-family{font-size:10px;line-height:1.9;color:var(--muted);margin:0}
+.person-name{font-family:var(--serif);font-size:clamp(27px,3.5vw,37px);line-height:1.12;margin:18px 0 10px;font-weight:500}
+.person-family{font-size:10.5px;line-height:1.95;color:var(--muted);margin:0}
 .person-family strong{font-weight:500;color:var(--ink)}
-.person-photo{position:relative;width:100%;max-width:250px;height:335px;margin:16px auto;overflow:hidden;background:#D8CFC2;border-radius:150px 150px 2px 2px;border:1px solid rgba(180,154,120,.45);box-shadow:0 15px 35px rgba(53,45,40,.07);opacity:0;transition:transform 1.1s var(--ease),opacity .9s ease}
+.person-photo{position:relative;width:100%;max-width:250px;height:335px;margin:18px auto;overflow:hidden;background:#D8CFC2;border-radius:150px 150px 2px 2px;border:1px solid rgba(180,154,120,.45);box-shadow:0 15px 35px rgba(53,45,40,.07);opacity:0;transition:transform 1.1s var(--ease),opacity .9s ease}
 .person-bride .person-photo{transform:translateX(35px)}
 .person-groom .person-photo{transform:translateX(-35px)}
 .person-bride.is-shown .person-photo,.person-groom.is-shown .person-photo{opacity:1;transform:translateX(0)}
@@ -83,7 +83,7 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .bridge-head{animation:arrowNudge 3s ease-in-out infinite}
 @keyframes arrowNudge{50%{transform:translateX(2px)}}
 .mobile-arrow{display:none}
-.ldr-ticket{max-width:490px;margin:55px auto 0;background:rgba(251,249,244,.8);border:1px solid var(--line);opacity:0;transform:translateY(20px);transition:opacity .9s ease,transform 1s var(--ease)}
+.ldr-ticket{max-width:490px;margin:62px auto 0;background:rgba(251,249,244,.84);border:1px solid var(--line);opacity:0;transform:translateY(20px);transition:opacity .9s ease,transform 1s var(--ease)}
 .ldr-ticket.is-shown{opacity:1;transform:translateY(0)}
 .ticket-top{display:flex;align-items:center;justify-content:space-between;padding:12px 19px;background:#E6DED1;border-bottom:1px solid var(--line);font-size:7px;letter-spacing:2.3px;text-transform:uppercase;color:var(--muted)}
 .ticket-main{padding:25px 20px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
@@ -96,49 +96,49 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .ticket-stub{padding:12px 18px;border-top:1px dashed var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:7px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
 .ticket-stub strong{color:var(--ink);font-weight:500}
 /* DATE */
-.date-section{background:var(--paper);padding:95px 24px;overflow:hidden}
-.std-stage{position:relative;width:100%;max-width:448px;min-height:505px;margin:38px auto 18px;opacity:0;transform:translateY(24px);transition:opacity .95s ease,transform 1.1s var(--ease)}
+.date-section{background:var(--paper);padding:110px 24px;overflow:hidden}
+.std-stage{position:relative;width:100%;max-width:460px;min-height:530px;margin:44px auto 22px;opacity:0;transform:translateY(24px);transition:opacity .95s ease,transform 1.1s var(--ease)}
 .date-section.visible .std-stage{opacity:1;transform:translateY(0)}
 .envelope-wrapper{position:relative;width:254px;margin:0 auto;z-index:2;filter:drop-shadow(0 12px 24px rgba(57,51,45,.08))}
 .envelope-flap{width:0;height:0;border-left:127px solid transparent;border-right:127px solid transparent;border-bottom:84px solid #D9CEBC;border-radius:4px;position:relative;z-index:1}
 .envelope-body{width:254px;height:126px;background:linear-gradient(165deg,#EBE4D7,#DDD3C2);border:1px solid var(--line);border-top:0;border-radius:0 0 8px 8px;position:relative;z-index:4;margin-top:-1px}
 .heart-doily-card{position:absolute;top:14px;left:50%;transform:translateX(-50%);width:206px;height:146px;background:var(--white);border:3px dotted #D4C8B6;border-radius:48% 48% 24% 24%;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:16px;z-index:3;box-shadow:0 6px 18px rgba(57,51,45,.07);text-align:center}
 .heart-doily-card span{font-family:var(--script);font-size:32px;line-height:1.02;color:var(--ink)}
-.photo-mat{position:absolute;top:246px;left:0;width:214px;padding:9px;background:var(--white);border:1px solid var(--line);box-shadow:0 12px 26px rgba(57,51,45,.08);z-index:4}
+.photo-mat{position:absolute;top:256px;left:0;width:218px;padding:10px;background:var(--white);border:1px solid var(--line);box-shadow:0 12px 26px rgba(57,51,45,.08);z-index:4}
 .photo-mat img{width:100%;aspect-ratio:4/3;height:auto;object-fit:cover;object-position:center 28%;border:1px solid #EAE3D7;background:var(--cream)}
-.wax-seal{position:absolute;top:216px;left:100px;width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#D9B9B4,var(--rose));box-shadow:0 4px 10px rgba(57,51,45,.16),inset 0 0 6px rgba(57,51,45,.14);z-index:6;display:flex;align-items:center;justify-content:center;color:var(--white);font-family:var(--serif);font-size:12.5px;font-weight:600;letter-spacing:.5px}
-.date-doily{position:absolute;top:208px;right:0;width:186px;min-height:194px;background:var(--cream);border:4px dotted var(--line);border-radius:18px;box-shadow:0 10px 22px rgba(57,51,45,.05);z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 14px;text-align:center}
+.wax-seal{position:absolute;top:220px;left:102px;width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#D9B9B4,var(--rose));box-shadow:0 4px 10px rgba(57,51,45,.16),inset 0 0 6px rgba(57,51,45,.14);z-index:6;display:flex;align-items:center;justify-content:center;color:var(--white);font-family:var(--serif);font-size:12.5px;font-weight:600;letter-spacing:.5px}
+.date-doily{position:absolute;top:218px;right:0;width:190px;min-height:198px;background:var(--cream);border:4px dotted var(--line);border-radius:18px;box-shadow:0 10px 22px rgba(57,51,45,.05);z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px 14px;text-align:center}
 .date-doily .d-num,.date-doily .d-mon,.date-doily .d-year{font-family:var(--serif);color:var(--ink);letter-spacing:2px;line-height:1.15}
 .date-doily .d-num{font-size:34px;font-weight:500}
 .date-doily .d-mon{font-size:21px;text-transform:uppercase;color:var(--sage);font-weight:500;letter-spacing:3px;margin:2px 0}
 .date-doily .d-year{font-size:20px;color:var(--muted)}
-.couple-script{position:absolute;bottom:0;right:6px;z-index:6;text-align:right;font-family:var(--script);font-size:46px;line-height:.92;color:var(--champagne);text-shadow:0 2px 10px rgba(245,241,233,.95)}
-.countdown-wrap{max-width:440px;margin:26px auto 0;opacity:0;transform:translateY(18px);transition:opacity .9s ease .1s,transform 1s var(--ease) .1s}
+.couple-script{position:absolute;bottom:2px;right:8px;z-index:6;text-align:right;font-family:var(--script);font-size:46px;line-height:.92;color:var(--champagne);text-shadow:0 2px 10px rgba(245,241,233,.95)}
+.countdown-wrap{max-width:440px;margin:34px auto 0;opacity:0;transform:translateY(18px);transition:opacity .9s ease .1s,transform 1s var(--ease) .1s}
 .date-section.visible .countdown-wrap{opacity:1;transform:translateY(0)}
-.countdown-caption{font-family:var(--serif);font-style:italic;font-size:16px;color:var(--muted);margin:0 0 14px}
+.countdown-caption{font-family:var(--serif);font-style:italic;font-size:16px;color:var(--muted);margin:0 0 16px}
 .countdown-pills{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 .cd-pill{padding:16px 8px 14px;border-radius:999px;background:var(--white);border:1px solid var(--line);box-shadow:0 8px 20px rgba(57,51,45,.04);text-align:center}
 .count-number{display:block;font-family:var(--serif);font-size:clamp(26px,4.8vw,34px);font-weight:500;line-height:1;margin-bottom:5px;color:var(--ink)}
 .count-label{display:block;font-size:7px;font-weight:500;text-transform:uppercase;letter-spacing:1.8px;color:var(--sage)}
-.venue{max-width:640px;margin:42px auto 0;padding:42px 24px;background:var(--white);border:1px solid var(--line);position:relative;opacity:0;transform:translateY(20px);transition:opacity .9s ease .15s,transform 1s var(--ease) .15s}
+.venue{max-width:650px;margin:52px auto 0;padding:46px 28px;background:var(--white);border:1px solid var(--line);position:relative;opacity:0;transform:translateY(20px);transition:opacity .9s ease .15s,transform 1s var(--ease) .15s}
 .venue:before,.venue:after{content:'';position:absolute;width:17px;height:17px;border:1px solid var(--line);border-radius:50%;background:var(--paper);top:50%;transform:translateY(-50%)}
 .venue:before{left:-9px}
 .venue:after{right:-9px}
 .date-section.visible .venue{opacity:1;transform:translateY(0)}
 .venue-name{font-family:var(--serif);font-size:36px;margin:14px 0 6px;font-weight:500}
-.venue-address{font-size:10px;color:var(--muted);line-height:1.9}
-.sessions-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0 26px;text-align:left}
-.session-card{padding:18px 16px;background:var(--paper);border:1px solid var(--line);transition:border-color .25s,box-shadow .25s}
+.venue-address{font-size:10.5px;color:var(--muted);line-height:1.95}
+.sessions-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0 30px;text-align:left}
+.session-card{padding:20px 18px;background:var(--paper);border:1px solid var(--line);transition:border-color .25s,box-shadow .25s}
 .session-card.is-highlighted{border-color:var(--sage);background:#F2F4F0;box-shadow:0 6px 18px rgba(123,135,119,.12)}
 .session-badge{display:inline-block;font-size:7px;letter-spacing:2px;text-transform:uppercase;color:var(--sage);font-weight:600;margin-bottom:6px}
 .session-title{font-family:var(--serif);font-size:23px;font-weight:500;margin:0 0 4px;color:var(--ink)}
 .session-time{font-size:10px;letter-spacing:1.1px;color:var(--ink);margin:0 0 6px;font-weight:500}
-.session-note{font-size:9.5px;line-height:1.65;color:var(--muted);margin:0}
-.outline-btn{display:inline-block;border:1px solid var(--ink);padding:12px 25px;font-size:8px;letter-spacing:2px;text-transform:uppercase;transition:background .3s,color .3s,transform .3s}
+.session-note{font-size:9.8px;line-height:1.7;color:var(--muted);margin:0}
+.outline-btn{display:inline-block;border:1px solid var(--ink);padding:12px 26px;font-size:8px;letter-spacing:2px;text-transform:uppercase;transition:background .3s,color .3s,transform .3s}
 .outline-btn:hover{background:var(--ink);color:var(--white);transform:translateY(-2px)}
 /* GALLERY */
-.gallery-section{background:var(--cream);padding:100px 24px;overflow:hidden}
-.gallery-grid{max-width:820px;margin:45px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center}
+.gallery-section{background:var(--cream);padding:112px 24px;overflow:hidden}
+.gallery-grid{max-width:820px;margin:50px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}
 .gallery-item{position:relative;overflow:hidden;background:var(--white);border:1px solid var(--line);padding:6px;width:100%;box-shadow:0 8px 22px rgba(57,51,45,.05);opacity:0;transition:opacity .9s ease,transform 1s var(--ease),box-shadow .3s}
 .gallery-item:nth-child(odd){transform:translateY(25px)}
 .gallery-item:nth-child(even){transform:translateY(50px)}
@@ -164,8 +164,8 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .timeline-section>*:not(.lily-corner-bottom-left){position:relative;z-index:2}
 .lily-corner-bottom-left{position:absolute;bottom:-10px;left:-12px;width:clamp(95px,16vw,135px);height:auto;transform:scaleX(-1) rotate(-8deg) translate(-25px,30px);pointer-events:none;opacity:0;z-index:1;transition:opacity 1s ease,transform 1.2s var(--ease)}
 .timeline-section.visible .lily-corner-bottom-left{opacity:.65;transform:scaleX(-1) rotate(-8deg) translate(0,0)}
-.timeline{max-width:660px;margin:48px auto 0;text-align:left;background:rgba(251,249,244,.75);border:1px solid var(--line);padding:10px 28px}
-.timeline-item{position:relative;display:grid;grid-template-columns:92px 18px 1fr;align-items:baseline;column-gap:12px;padding:22px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(14px);transition:opacity .75s ease,transform .85s var(--ease)}
+.timeline{max-width:660px;margin:52px auto 0;text-align:left;background:rgba(251,249,244,.78);border:1px solid var(--line);padding:12px 30px}
+.timeline-item{position:relative;display:grid;grid-template-columns:94px 18px 1fr;align-items:baseline;column-gap:14px;padding:24px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(14px);transition:opacity .75s ease,transform .85s var(--ease)}
 .timeline-section.visible .timeline-item{opacity:1;transform:translateY(0)}
 .timeline-section.visible .timeline-item:nth-child(1){transition-delay:.06s}
 .timeline-section.visible .timeline-item:nth-child(2){transition-delay:.13s}
@@ -174,18 +174,18 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .timeline-section.visible .timeline-item:nth-child(5){transition-delay:.34s}
 .timeline-item:last-child{border-bottom:0}
 .timeline-marker{position:relative;display:flex;justify-content:center;align-self:stretch}
-.timeline-marker:before{content:'';position:absolute;top:14px;bottom:-36px;left:50%;width:1px;background:var(--line);transform:translateX(-50%)}
+.timeline-marker:before{content:'';position:absolute;top:14px;bottom:-38px;left:50%;width:1px;background:var(--line);transform:translateX(-50%)}
 .timeline-item:last-child .timeline-marker:before{display:none}
 .timeline-marker:after{content:'';position:relative;z-index:1;width:8px;height:8px;margin-top:8px;border:1.5px solid var(--sage);background:var(--white);border-radius:50%;box-shadow:0 0 0 4px var(--white)}
-.timeline-content{display:flex;flex-direction:column;gap:4px}
+.timeline-content{display:flex;flex-direction:column;gap:5px}
 .timeline-time{font-size:11px;font-weight:600;letter-spacing:.9px;text-transform:uppercase;color:var(--sage);white-space:nowrap}
-.timeline-title{font-family:var(--serif);font-size:clamp(21px,2.8vw,25px);font-style:italic;font-weight:500;line-height:1.2;color:var(--ink)}
-.timeline-desc{font-size:12px;line-height:1.75;color:var(--muted);margin:0;font-weight:300}
-.timeline-note{max-width:660px;margin:22px auto 0;font-size:10.5px;font-style:italic;line-height:1.8;color:var(--muted);text-align:center}
-.note{background:var(--cream);padding:32px 22px;max-width:540px;margin:55px auto 0;text-align:center;opacity:0;transform:translateY(20px);transition:opacity .9s ease .2s,transform 1s var(--ease) .2s}
+.timeline-title{font-family:var(--serif);font-size:clamp(21px,2.8vw,25px);font-style:italic;font-weight:500;line-height:1.22;color:var(--ink)}
+.timeline-desc{font-size:12px;line-height:1.8;color:var(--muted);margin:0;font-weight:300}
+.timeline-note{max-width:660px;margin:24px auto 0;font-size:10.5px;font-style:italic;line-height:1.85;color:var(--muted);text-align:center}
+.note{background:var(--cream);padding:34px 24px;max-width:540px;margin:60px auto 0;text-align:center;opacity:0;transform:translateY(20px);transition:opacity .9s ease .2s,transform 1s var(--ease) .2s}
 .timeline-section.visible .note{opacity:1;transform:translateY(0)}
-.note-title{font-family:var(--serif);font-size:29px;margin:0 0 8px;font-weight:500}
-.palette-sub{font-size:10px;color:var(--muted);margin:0 0 24px}
+.note-title{font-family:var(--serif);font-size:30px;margin:0 0 8px;font-weight:500}
+.palette-sub{font-size:10.5px;line-height:1.85;color:var(--muted);margin:0 0 24px}
 .palette-swatches{display:flex;flex-wrap:wrap;justify-content:center;gap:25px}
 .swatch-item{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:65px}
 .swatch-dot{width:39px;height:39px;border-radius:50%;border:1px solid rgba(53,45,40,.12);box-shadow:0 3px 10px #0000000c}
@@ -194,10 +194,10 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .timeline-section.visible .cat-accent{opacity:.9;transform:translateX(0)}
 /* GIFT & RSVP */
 .gift-section{background:var(--cream);overflow:hidden}
-.centre-lily-divider{width:min(170px,48vw);height:auto;margin:0 auto 20px;opacity:0;transform:translateY(20px);transition:opacity .9s ease,transform 1s var(--ease)}
+.centre-lily-divider{width:min(170px,48vw);height:auto;margin:0 auto 22px;opacity:0;transform:translateY(20px);transition:opacity .9s ease,transform 1s var(--ease)}
 .gift-section.visible .centre-lily-divider{opacity:.85;transform:translateY(0)}
-.gift-grid{max-width:640px;margin:45px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.gift-card{background:var(--white);padding:35px 20px;border:1px solid var(--line);text-align:center;opacity:0;transform:translateY(25px);transition:opacity .9s ease,transform 1s var(--ease),box-shadow .4s}
+.gift-grid{max-width:640px;margin:48px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.gift-card{background:var(--white);padding:36px 22px;border:1px solid var(--line);text-align:center;opacity:0;transform:translateY(25px);transition:opacity .9s ease,transform 1s var(--ease),box-shadow .4s}
 .gift-section.visible .gift-card{opacity:1;transform:translateY(0)}
 .gift-section.visible .gift-card:nth-child(2){transition-delay:.15s}
 .gift-section.visible .gift-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px #0000000c}
@@ -207,9 +207,9 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .copy-btn{margin-top:18px;background:transparent;border:1px solid var(--line);padding:10px 19px;font-size:7px;letter-spacing:1.7px;text-transform:uppercase;color:var(--ink);transition:.3s}
 .copy-btn:hover{background:var(--ink);color:white}
 .rsvp-section{background:var(--paper)}
-.rsvp-form{max-width:470px;margin:40px auto 0;background:var(--white);padding:35px;border:1px solid var(--line);text-align:left;opacity:0;transform:translateY(20px);transition:opacity .9s ease,transform 1s var(--ease)}
+.rsvp-form{max-width:470px;margin:44px auto 0;background:var(--white);padding:36px;border:1px solid var(--line);text-align:left;opacity:0;transform:translateY(20px);transition:opacity .9s ease,transform 1s var(--ease)}
 .rsvp-section.visible .rsvp-form{opacity:1;transform:translateY(0)}
-.form-group{margin-bottom:19px}
+.form-group{margin-bottom:20px}
 .form-group label{display:block;font-size:9px;margin-bottom:8px;color:var(--muted)}
 .form-group input,.form-group select,.form-group textarea{width:100%;padding:13px 12px;border:1px solid var(--line);background:var(--paper);border-radius:0;font-size:11px;color:var(--ink);outline:none;transition:border-color .25s}
 .form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--sage)}
@@ -217,15 +217,15 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .submit-btn{width:100%;background:var(--ink);color:white;border:0;padding:15px;font-size:8px;text-transform:uppercase;letter-spacing:2px;transition:background .3s}
 .submit-btn:hover{background:var(--sage)}
 .submit-btn:disabled{opacity:.5;cursor:wait}
-.success-box{max-width:470px;margin:25px auto;padding:32px 22px;background:var(--cream);border:1px solid var(--line);text-align:center;animation:fadeUp .85s var(--ease) both}
+.success-box{max-width:470px;margin:25px auto;padding:34px 24px;background:var(--cream);border:1px solid var(--line);text-align:center;animation:fadeUp .85s var(--ease) both}
 .success-title{font-family:var(--serif);font-size:37px;font-weight:400}
 .success-session{font-size:9px;letter-spacing:1.8px;text-transform:uppercase;color:var(--sage);font-weight:600;margin:8px 0 0}
 .guest-qr{width:130px;height:130px;margin:18px auto;background:white;padding:8px}
 .guest-code{font-size:15px;letter-spacing:2px;font-weight:600}
 /* FOOTER & MOTION */
-.footer{padding:85px 24px 35px;background:#39352F;color:var(--paper);text-align:center}
+.footer{padding:92px 24px 38px;background:#39352F;color:var(--paper);text-align:center}
 .footer-title{font-family:var(--serif);font-size:clamp(48px,9vw,72px);font-style:italic;font-weight:400;margin:25px 0}
-.footer-copy{max-width:420px;margin:auto;font-size:10px;line-height:2;color:#D0C7BC}
+.footer-copy{max-width:420px;margin:auto;font-size:10.5px;line-height:2.05;color:#D0C7BC}
 .footer-names{font-family:var(--serif);font-size:29px;margin:28px 0 8px}
 .footer-date{font-size:8px;letter-spacing:3px;color:#C3B29E}
 .footer-credit{margin-top:45px;padding-top:17px;border-top:1px solid #5D554C;font-size:7px;letter-spacing:2px;color:#B9AEA2}
@@ -236,29 +236,29 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 @keyframes spin{to{transform:rotate(360deg)}}
 body.invitation-open .music-btn{opacity:1;pointer-events:auto}
 @media(max-width:650px){
-.section,.couple-section,.gallery-section,.date-section{padding:76px 18px}
-.opening{min-height:100svh;padding:85px 22px}
+.section,.couple-section,.gallery-section,.date-section{padding:86px 20px}
+.opening{min-height:100svh;padding:96px 22px}
 .lily-corner-top-left,.lily-corner-top-right{width:70px}
-.verse{font-size:19px;line-height:1.65;margin:24px auto 17px;padding:0 8px}
-.section-title{font-size:43px}
-.section-copy{font-size:10.5px;line-height:1.9}
+.verse{font-size:19.5px;line-height:1.7;margin:26px auto 18px;padding:0 8px}
+.section-title{font-size:42px}
+.section-copy{font-size:11px;line-height:1.98}
 .hero{padding:28px 20px}
 .hero-frame{inset:12px}
-.couple-grid{grid-template-columns:1fr;gap:14px;margin-top:38px}
+.couple-grid{grid-template-columns:1fr;gap:16px;margin-top:42px}
 .couple-bridge{margin:0;gap:2px}
 .desktop-arrow{display:none}
 .mobile-arrow{display:block}
 .bridge-arrow{width:22px;height:42px}
 .ampersand{font-size:33px}
-.person-photo{max-width:235px;height:300px;margin:13px auto}
+.person-photo{max-width:235px;height:300px;margin:14px auto}
 .person-name{font-size:29px}
-.ldr-ticket{margin-top:42px}
+.ldr-ticket{margin-top:46px}
 .ticket-top,.ticket-stub{padding:10px 12px;font-size:6.5px;letter-spacing:1px}
 .ticket-main{padding:21px 10px;gap:7px}
 .ticket-code{font-size:29px}
 .ticket-path{min-width:65px}
 .ticket-path svg{width:65px}
-.std-stage{max-width:356px;min-height:auto;margin:24px auto 8px;display:grid;grid-template-columns:1.15fr .85fr;gap:10px;align-items:start}
+.std-stage{max-width:356px;min-height:auto;margin:28px auto 12px;display:grid;grid-template-columns:1.15fr .85fr;gap:12px;align-items:start}
 .envelope-wrapper{grid-column:1 / -1;width:248px;margin:0 auto 4px;padding-top:44px}
 .envelope-flap{border-left-width:124px;border-right-width:124px;border-bottom-width:64px;margin-top:-44px}
 .envelope-body{width:248px;height:66px;position:relative;z-index:4;background:linear-gradient(165deg,#E7DFD1,#D8CEBE);box-shadow:0 -3px 10px rgba(57,51,45,.06)}
@@ -271,34 +271,34 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
 .date-doily .d-num{font-size:30px}
 .date-doily .d-mon{font-size:18px}
 .date-doily .d-year{font-size:17px}
-.couple-script{position:static;grid-column:1 / -1;text-align:center;font-size:40px;margin-top:4px}
+.couple-script{position:static;grid-column:1 / -1;text-align:center;font-size:40px;margin-top:6px}
 .countdown-pills{gap:7px}
 .cd-pill{padding:14px 4px 12px}
-.venue{padding:35px 18px;margin-top:34px}
+.venue{padding:38px 18px;margin-top:40px}
 .venue-name{font-size:31px}
-.sessions-grid{grid-template-columns:1fr;gap:10px}
-.gallery-grid{gap:10px;margin-top:32px}
+.sessions-grid{grid-template-columns:1fr;gap:12px}
+.gallery-grid{gap:12px;margin-top:36px}
 .gallery-item{padding:4px}
 .lightbox-nav{width:36px;height:36px;font-size:18px}
 .lightbox-prev{left:8px}
 .lightbox-next{right:8px}
-.timeline{margin-top:36px;padding:6px 18px}
-.timeline-item{grid-template-columns:16px 1fr;column-gap:12px;row-gap:4px;padding:18px 0}
+.timeline{margin-top:40px;padding:8px 18px}
+.timeline-item{grid-template-columns:16px 1fr;column-gap:12px;row-gap:4px;padding:20px 0}
 .timeline-marker{grid-row:1 / span 2;justify-content:flex-start}
-.timeline-marker:before{top:14px;bottom:-30px;left:4px}
+.timeline-marker:before{top:14px;bottom:-32px;left:4px}
 .timeline-marker:after{margin-top:7px}
 .timeline-time{grid-column:2;font-size:10px}
 .timeline-content{grid-column:2;gap:2px}
 .timeline-title{font-size:21px}
 .timeline-desc{font-size:11.5px}
-.gift-grid{grid-template-columns:1fr;gap:12px;margin-top:32px}
-.gift-card{padding:29px 18px}
-.rsvp-form{padding:24px 17px;margin-top:30px}
-.note{padding:27px 15px}
+.gift-grid{grid-template-columns:1fr;gap:14px;margin-top:36px}
+.gift-card{padding:30px 18px}
+.rsvp-form{padding:26px 18px;margin-top:34px}
+.note{padding:28px 16px}
 .palette-swatches{gap:20px}
 .swatch-item{min-width:55px}
 .swatch-dot{width:34px;height:34px}
-.footer{padding:70px 22px 30px}
+.footer{padding:76px 22px 32px}
 .music-btn{width:41px;height:41px;right:17px;bottom:18px}
 }
 @media(prefers-reduced-motion:reduce){
@@ -330,11 +330,11 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
   <blockquote class="verse">"Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang."</blockquote>
   <p class="verse-ref">QS. Ar-Rum: 21</p>
   <div class="rule"></div>
-  <p class="section-copy">Dengan penuh rasa syukur dan kebahagiaan, kami mengundang keluarga dan sahabat untuk hadir serta berbagi kebahagiaan dalam hari istimewa kami.</p>
+  <p class="section-copy">Dengan rasa syukur yang tenang dan hati yang penuh cinta, kami mengundang keluarga serta sahabat terdekat untuk menyaksikan dan merayakan awal rumah tangga kami.</p>
 </section>
 <section class="couple-section lace-textured reveal">
   <div class="container center">
-    <p class="eyebrow">Together With Our Families</p>
+    <p class="eyebrow">Modern Intimate Wedding</p>
     <h2 class="section-title">Meet the Couple</h2>
     <div class="couple-grid">
       <div class="person person-bride couple-step">
@@ -369,13 +369,13 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
     </div>
     <div class="ldr-ticket couple-step" aria-label="Perjalanan jarak jauh menuju hari pernikahan">
       <div class="ticket-top">
-        <span>From Miles to Forever</span>
+        <span>Our Journey Together</span>
         <span>2026 — 2028</span>
       </div>
       <div class="ticket-main">
         <div class="ticket-port">
           <div class="ticket-code">21.06</div>
-          <div class="ticket-city">Where We Began</div>
+          <div class="ticket-city">First Chapter</div>
         </div>
         <div class="ticket-path" aria-hidden="true">
           <svg viewBox="0 0 104 20" fill="none">
@@ -383,7 +383,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
             <circle cx="8" cy="10" r="2.6" fill="#FCFAF6" stroke="#788476" stroke-width="1.4"/>
             <g class="bridge-head"><path d="M88 5.5 L95.5 10 L88 14.5" stroke="#B49B78" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>
           </svg>
-          <span class="ticket-miles">Distance Kept</span>
+          <span class="ticket-miles">Miles to Altar</span>
         </div>
         <div class="ticket-port">
           <div class="ticket-code">09.09</div>
@@ -392,7 +392,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
       </div>
       <div class="ticket-stub">
         <span>Couple: <strong>Evi &amp; Rama</strong></span>
-        <span>Venue: <strong>Kebin Coffee &amp; Eatery</strong></span>
+        <span>Bogor: <strong>Kebin Coffee &amp; Eatery</strong></span>
       </div>
     </div>
   </div>
@@ -428,22 +428,22 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
       </div>
     </div>
     <div class="venue">
-      <p class="eyebrow">The Venue</p>
+      <p class="eyebrow">Venue &amp; Sessions</p>
       <h3 class="venue-name">Kebin Coffee &amp; Eatery</h3>
       <p class="venue-address">Bubulak, Bogor Barat, Kota Bogor, Jawa Barat<br>Sabtu, 9 September 2028</p>
-      <p class="section-copy">Perayaan kami terbagi dalam dua sesi yang selaras dengan susunan acara: akad nikah untuk keluarga inti, lalu ramah tamah untuk sahabat dan tamu undangan.</p>
+      <p class="section-copy">Rangkaian intimate wedding kami terbagi menjadi dua sesi terpisah: prosesi akad nikah untuk keluarga inti, diikuti sesi jamuan bagi tamu undangan.</p>
       <div class="sessions-grid">
         <div class="session-card" id="session-card-akad">
-          <span class="session-badge">Sesi 1 · Keluarga Inti</span>
-          <h4 class="session-title">Akad Nikah &amp; Ramah Tamah</h4>
+          <span class="session-badge">Sesi 1 · Akad Nikah</span>
+          <h4 class="session-title">Akad Nikah</h4>
           <p class="session-time">09.00 – 10.15 WIB</p>
-          <p class="session-note">Khusus keluarga inti. Diawali dengan prosesi akad nikah, dilanjutkan ramah tamah hangat bersama keluarga.</p>
+          <p class="session-note">Khusus keluarga inti. Prosesi ijab kabul berlangsung khidmat sebelum memasuki jamuan tamu.</p>
         </div>
         <div class="session-card" id="session-card-mingle">
-          <span class="session-badge">Sesi 2 · Tamu Undangan</span>
+          <span class="session-badge">Sesi 2 · Resepsi Intimate</span>
           <h4 class="session-title">Celebration &amp; Dining</h4>
           <p class="session-time">10.15 – 13.00 WIB</p>
-          <p class="session-note">Bersilaturahmi, menikmati hidangan, dan berfoto bersama kedua mempelai hingga sesi penutup.</p>
+          <p class="session-note">Untuk tamu undangan. Silaturahmi, santap bersama, dan sesi foto hangat bersama kedua mempelai.</p>
         </div>
       </div>
       <a href="https://maps.google.com/?q=Kebin+Coffee+%26+Eatery+Bogor" target="_blank" rel="noopener noreferrer" class="outline-btn">Lihat Lokasi Acara</a>
@@ -476,14 +476,14 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
   <div class="container center">
     <p class="eyebrow">Alur Acara</p>
     <h2 class="section-title">Order of Events</h2>
-    <p class="section-copy">Susunan acara yang mengalir dari prosesi akad nikah bersama keluarga inti hingga jamuan hangat bersama seluruh tamu undangan.</p>
+    <p class="section-copy">Setiap bagian disusun terpisah agar suasana akad nikah tetap khidmat dan sesi resepsi intimate terasa leluasa.</p>
     <div class="timeline">
       <div class="timeline-item">
         <span class="timeline-time">08.45 WIB</span>
         <div class="timeline-marker"></div>
         <div class="timeline-content">
           <span class="timeline-title">Family Gathering</span>
-          <p class="timeline-desc">Menyambut kedatangan keluarga inti sebelum prosesi akad nikah dimulai.</p>
+          <p class="timeline-desc">Penyambutan keluarga inti di Kebin Coffee &amp; Eatery sebelum akad dimulai.</p>
         </div>
       </div>
       <div class="timeline-item">
@@ -499,7 +499,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
         <div class="timeline-marker"></div>
         <div class="timeline-content">
           <span class="timeline-title">Celebration &amp; Dining</span>
-          <p class="timeline-desc">Bersilaturahmi, menikmati hidangan, dan mengabadikan momen bersama kedua mempelai.</p>
+          <p class="timeline-desc">Pembukaan sesi tamu undangan, jamuan makan, dan foto bersama mempelai.</p>
         </div>
       </div>
       <div class="timeline-item">
@@ -507,7 +507,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
         <div class="timeline-marker"></div>
         <div class="timeline-content">
           <span class="timeline-title">Farewell &amp; Gratitude</span>
-          <p class="timeline-desc">Sesi pamit dan ucapan terima kasih hangat kepada keluarga serta sahabat.</p>
+          <p class="timeline-desc">Sesi pamit dan ucapan terima kasih kepada keluarga serta tamu yang hadir.</p>
         </div>
       </div>
       <div class="timeline-item">
@@ -515,14 +515,14 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
         <div class="timeline-marker"></div>
         <div class="timeline-content">
           <span class="timeline-title">Until Next Time</span>
-          <p class="timeline-desc">Penutup akhir seluruh rangkaian perayaan di Kebin Coffee &amp; Eatery.</p>
+          <p class="timeline-desc">Penutup seluruh rangkaian acara di Bogor.</p>
         </div>
       </div>
     </div>
-    <p class="timeline-note">Susunan waktu dapat menyesuaikan dengan jalannya acara. Terima kasih telah meluangkan waktu untuk berbagi kebahagiaan bersama kami.</p>
+    <p class="timeline-note">Mohon hadir sesuai sesi yang tertera pada undangan Anda. Terima kasih atas pengertian dan doa restunya.</p>
     <div class="note">
       <h3 class="note-title">Color Palette</h3>
-      <p class="palette-sub">Kami menyarankan busana dengan nuansa warna hangat dan lembut, seperti sage, dusty rose, butter cream, serta warna-warna bumi yang natural.</p>
+      <p class="palette-sub">Busana bernuansa hangat dan lembut—seperti sage, dusty rose, serta butter cream—akan melengkapi suasana intimate kami.</p>
       <div class="palette-swatches" aria-label="Palet warna busana">
         <div class="swatch-item"><span class="swatch-dot" style="background:#7B8777"></span><span class="swatch-name">Sage</span></div>
         <div class="swatch-item"><span class="swatch-dot" style="background:#C9A5A0"></span><span class="swatch-name">Dusty Rose</span></div>
@@ -537,7 +537,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
     <img src="centre.png" alt="" aria-hidden="true" class="centre-lily-divider">
     <p class="eyebrow">Gifts of Love</p>
     <h2 class="section-title">Wedding Gift</h2>
-    <p class="section-copy">Doa restu dan kehadiran Anda merupakan hadiah terindah bagi kami. Namun, bagi keluarga dan sahabat yang berkenan berbagi tanda kasih, dapat disampaikan melalui:</p>
+    <p class="section-copy">Kehadiran dan doa restu Anda sudah menjadi hadiah terindah. Bila berkenan berbagi tanda kasih, dapat disampaikan melalui rekening berikut:</p>
     <div class="gift-grid">
       <div class="gift-card">
         <p class="gift-bank">BCA</p>
@@ -558,7 +558,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
   <div class="container center">
     <p class="eyebrow">Kindly RSVP</p>
     <h2 class="section-title">RSVP</h2>
-    <p class="section-copy">Kehadiran Anda akan menjadi bagian indah dari perayaan kami. Mohon konfirmasikan nama dan sesi kehadiran melalui formulir berikut.</p>
+    <p class="section-copy">Mohon konfirmasikan nama dan sesi kehadiran Anda agar kami dapat menyiapkan tempat dengan nyaman.</p>
     <form id="rsvp-form" class="rsvp-form">
       <div class="form-group">
         <label for="nama">Nama Lengkap</label>
@@ -568,7 +568,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
         <label for="sesi">Sesi Kehadiran</label>
         <select id="sesi" name="sesi" required>
           <option value="" disabled selected>Pilih sesi</option>
-          <option value="Sesi 1: Akad Nikah & Ramah Tamah (Keluarga Inti)">Sesi 1 · Akad Nikah &amp; Ramah Tamah (09.00–10.15 WIB)</option>
+          <option value="Sesi 1: Akad Nikah & Ramah Tamah (Keluarga Inti)">Sesi 1 · Akad Nikah (09.00–10.15 WIB)</option>
           <option value="Sesi 2: Ramah Tamah & Mingle">Sesi 2 · Celebration &amp; Dining (10.15–13.00 WIB)</option>
         </select>
       </div>
@@ -602,7 +602,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
 <footer class="footer">
   <p class="eyebrow" style="color:#C3B29E">Always &amp; Forever</p>
   <h2 class="footer-title">Forever &amp; Always</h2>
-  <p class="footer-copy">Terima kasih telah menjadi bagian dari cerita kami. Semoga doa dan restu yang terucap menjadi pelukan hangat di awal langkah rumah tangga kami.</p>
+  <p class="footer-copy">Dari langkah pertama hingga hari ini, terima kasih telah mengiringi kisah kami. Sampai jumpa di Bogor pada 9 September 2028.</p>
   <div class="rule"></div>
   <p class="footer-names">Evi &amp; Rama</p>
   <p class="footer-date">09 · 09 · 28</p>
@@ -631,7 +631,7 @@ const mingleCard=document.getElementById('session-card-mingle');
 if(sessionParam==='akad'||sessionParam==='1'||sessionParam==='keluarga'){
   sesiSelect.value='Sesi 1: Akad Nikah & Ramah Tamah (Keluarga Inti)';
   akadCard.classList.add('is-highlighted');
-  heroSessionTag.textContent='Sesi 1 · Akad Nikah & Ramah Tamah';
+  heroSessionTag.textContent='Sesi 1 · Akad Nikah';
   heroSessionTag.hidden=false;
 }else if(sessionParam==='mingle'||sessionParam==='2'||sessionParam==='tamu'){
   sesiSelect.value='Sesi 2: Ramah Tamah & Mingle';
