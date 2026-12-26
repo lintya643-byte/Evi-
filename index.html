@@ -125,16 +125,17 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .venue:before{left:-9px}
 .venue:after{right:-9px}
 .date-section.visible .venue{opacity:1;transform:translateY(0)}
-.venue-name{font-family:var(--serif);font-size:36px;margin:14px 0 6px;font-weight:500}
-.venue-address{font-size:10.5px;color:var(--muted);line-height:1.95}
-.sessions-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0 30px;text-align:left}
+.venue-name{font-family:var(--serif);font-size:36px;margin:14px 0 8px;font-weight:500}
+.venue-address{font-size:10.5px;color:var(--muted);line-height:2.15;margin:0 0 16px}
+.venue-meta{display:block;margin-top:6px;letter-spacing:1.4px;text-transform:uppercase;font-size:8.5px;color:var(--sage);font-weight:600}
+.sessions-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0 32px;text-align:left}
 .session-card{padding:20px 18px;background:var(--paper);border:1px solid var(--line);transition:border-color .25s,box-shadow .25s}
 .session-card.is-highlighted{border-color:var(--sage);background:#F2F4F0;box-shadow:0 6px 18px rgba(123,135,119,.12)}
 .session-badge{display:inline-block;font-size:7px;letter-spacing:2px;text-transform:uppercase;color:var(--sage);font-weight:600;margin-bottom:6px}
 .session-title{font-family:var(--serif);font-size:23px;font-weight:500;margin:0 0 4px;color:var(--ink)}
 .session-time{font-size:10px;letter-spacing:1.1px;color:var(--ink);margin:0 0 6px;font-weight:500}
 .session-note{font-size:9.8px;line-height:1.7;color:var(--muted);margin:0}
-.outline-btn{display:inline-block;border:1px solid var(--ink);padding:12px 26px;font-size:8px;letter-spacing:2px;text-transform:uppercase;transition:background .3s,color .3s,transform .3s}
+.outline-btn{display:inline-block;margin-top:4px;border:1px solid var(--ink);padding:12px 26px;font-size:8px;letter-spacing:2px;text-transform:uppercase;transition:background .3s,color .3s,transform .3s}
 .outline-btn:hover{background:var(--ink);color:var(--white);transform:translateY(-2px)}
 /* GALLERY */
 .gallery-section{background:var(--cream);padding:112px 24px;overflow:hidden}
@@ -164,7 +165,8 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .timeline-section>*:not(.lily-corner-bottom-left){position:relative;z-index:2}
 .lily-corner-bottom-left{position:absolute;bottom:-10px;left:-12px;width:clamp(95px,16vw,135px);height:auto;transform:scaleX(-1) rotate(-8deg) translate(-25px,30px);pointer-events:none;opacity:0;z-index:1;transition:opacity 1s ease,transform 1.2s var(--ease)}
 .timeline-section.visible .lily-corner-bottom-left{opacity:.65;transform:scaleX(-1) rotate(-8deg) translate(0,0)}
-.timeline{max-width:660px;margin:52px auto 0;text-align:left;background:rgba(251,249,244,.78);border:1px solid var(--line);padding:12px 30px}
+.timeline-legend{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:6px 14px;border:1px solid var(--line);background:var(--white);font-size:8px;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted)}
+.timeline{max-width:660px;margin:28px auto 0;text-align:left;background:rgba(251,249,244,.84);border:1px solid var(--line);border-left:3px solid var(--sage);padding:12px 30px}
 .timeline-item{position:relative;display:grid;grid-template-columns:94px 18px 1fr;align-items:baseline;column-gap:14px;padding:24px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(14px);transition:opacity .75s ease,transform .85s var(--ease)}
 .timeline-section.visible .timeline-item{opacity:1;transform:translateY(0)}
 .timeline-section.visible .timeline-item:nth-child(1){transition-delay:.06s}
@@ -281,7 +283,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
 .lightbox-nav{width:36px;height:36px;font-size:18px}
 .lightbox-prev{left:8px}
 .lightbox-next{right:8px}
-.timeline{margin-top:40px;padding:6px 14px}
+.timeline{margin-top:24px;padding:6px 14px}
 .timeline-item{grid-template-columns:16px 1fr;column-gap:10px;row-gap:4px;padding:18px 0}
 .timeline-marker{grid-row:1 / span 2;justify-content:flex-start}
 .timeline-marker:before{top:14px;bottom:-32px;left:4px}
@@ -368,8 +370,8 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
     </div>
     <div class="ldr-ticket couple-step" aria-label="Perjalanan jarak jauh menuju hari pernikahan">
       <div class="ticket-top">
+        <span>Love Story</span>
         <span>Across Miles &amp; Time</span>
-        <span>2026 — 2028</span>
       </div>
       <div class="ticket-main">
         <div class="ticket-port">
@@ -390,7 +392,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
         </div>
       </div>
       <div class="ticket-stub">
-        <span>Couple: <strong>Evi &amp; Rama</strong></span>
+        <span>Journey: <strong>2026 — 2028</strong></span>
         <span>Venue: <strong>Kebin Coffee &amp; Eatery</strong></span>
       </div>
     </div>
@@ -398,7 +400,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
 </section>
 <section class="date-section center reveal" id="save-the-date">
   <div class="container">
-    <p class="eyebrow">Save the Date</p>
+    <p class="eyebrow">The Wedding Date</p>
     <h2 class="section-title">Save the Date</h2>
     <div class="std-stage">
       <div class="envelope-wrapper">
@@ -429,7 +431,10 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
     <div class="venue">
       <p class="eyebrow">The Celebration</p>
       <h3 class="venue-name">Kebin Coffee &amp; Eatery</h3>
-      <p class="venue-address">Bubulak, Bogor Barat, Kota Bogor, Jawa Barat<br>Minggu, 9 September 2028</p>
+      <p class="venue-address">
+        Bubulak, Bogor Barat, Kota Bogor, Jawa Barat
+        <span class="venue-meta">Minggu, 9 September 2028</span>
+      </p>
       <p class="section-copy">Satu hari istimewa dengan dua rangkaian acara bersama keluarga dan sahabat.</p>
       <div class="sessions-grid">
         <div class="session-card" id="session-card-akad">
@@ -473,9 +478,10 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
 <section class="section timeline-section reveal">
   <img src="corner.png" alt="" aria-hidden="true" class="lily-corner-bottom-left">
   <div class="container center">
-    <p class="eyebrow">Order of Events</p>
+    <p class="eyebrow">Event Chronology</p>
     <h2 class="section-title">Order of Events</h2>
-    <p class="section-copy">Berikut susunan acara yang telah kami persiapkan untuk menemani kebersamaan keluarga dan sahabat di hari istimewa kami.</p>
+    <p class="section-copy">Kronologi rangkaian acara di lokasi (terpisah dari pembagian sesi tamu pada kartu di atas).</p>
+    <div class="timeline-legend">Kronologi Waktu · Kebin Coffee &amp; Eatery</div>
     <div class="timeline">
       <div class="timeline-item">
         <span class="timeline-time">08.45 WIB</span>
@@ -534,13 +540,13 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
         <p class="gift-bank">BCA</p>
         <p id="rek-1" class="gift-number">7015346175</p>
         <p class="gift-owner">a.n. Evi Lintya Alvani</p>
-        <button type="button" class="copy-btn" onclick="copyText('rek-1',this)">Salin Rekening</button>
+        <button type="button" class="copy-btn" onclick="copyText('rek-1',this)">Copy Account</button>
       </div>
       <div class="gift-card">
         <p class="gift-bank">BCA</p>
         <p id="rek-2" class="gift-number">8410888701</p>
         <p class="gift-owner">a.n. Muhammad Rizqi Ramadlani</p>
-        <button type="button" class="copy-btn" onclick="copyText('rek-2',this)">Salin Rekening</button>
+        <button type="button" class="copy-btn" onclick="copyText('rek-2',this)">Copy Account</button>
       </div>
     </div>
   </div>
@@ -586,12 +592,12 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
       <p id="guest-id-text" class="guest-code"></p>
       <img id="guest-qr" class="guest-qr" alt="QR Code Tamu">
       <p class="timeline-desc">Simpan QR Code ini untuk ditunjukkan saat registrasi tamu.</p>
-      <button type="button" class="copy-btn" onclick="copyText('guest-id-text',this)">Salin ID Tamu</button>
+      <button type="button" class="copy-btn" onclick="copyText('guest-id-text',this)">Copy Guest ID</button>
     </div>
   </div>
 </section>
 <footer class="footer">
-  <p class="eyebrow" style="color:#C3B29E">Your Wishes Matter</p>
+  <p class="eyebrow" style="color:#C3B29E">Closing Moments</p>
   <h2 class="footer-title">Forever &amp; Always</h2>
   <p class="footer-copy">Dengan penuh sukacita, kami menantikan kehadiran keluarga dan sahabat untuk berbagi kebahagiaan serta mengiringi awal perjalanan rumah tangga kami dengan doa terbaik.</p>
   <div class="rule"></div>
@@ -633,8 +639,8 @@ if(sessionParam==='akad'||sessionParam==='1'||sessionParam==='keluarga'){
 const targetDate=new Date('2028-09-09T09:00:00+07:00').getTime();
 const countdownIds=['days','hours','minutes','seconds'];
 function updateCountdown(){
-  const diff=targetDate-Date.now();
-  if(diff<=0){
+  const diff=Math.max(0,targetDate-Date.now());
+  if(diff===0){
     countdownIds.forEach(id=>document.getElementById(id).textContent='00');
     document.getElementById('countdown-caption').textContent='The day has arrived';
     return;
@@ -748,7 +754,7 @@ async function copyText(id,button){
       if(!copied)throw new Error('Clipboard unavailable');
     }
     const original=button.textContent;
-    button.textContent='Tersalin ✓';
+    button.textContent='Copied ✓';
     button.disabled=true;
     window.setTimeout(()=>{
       button.textContent=original;
