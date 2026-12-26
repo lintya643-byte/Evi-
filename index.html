@@ -443,7 +443,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
           <span class="session-badge">Sesi 1 · Khusus Keluarga Inti</span>
           <h4 class="session-title">Akad Nikah</h4>
           <p class="session-time">09.00 – 10.10 WIB</p>
-          <p class="session-note">Mengawali hari istimewa melalui prosesi akad nikah, dilanjutkan dengan ramah tamah bersama keluarga inti.</p>
+          <p class="session-note">Prosesi akad nikah bersama keluarga inti.</p>
         </div>
         <div class="session-card" id="session-card-mingle">
           <span class="session-badge">Sesi 2 · Keluarga &amp; Sahabat</span>
@@ -529,7 +529,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
     <p class="timeline-note">Susunan waktu dapat menyesuaikan dengan jalannya acara.</p>
     <div class="note">
       <h3 class="note-title">Color Palette</h3>
-      <p class="palette-sub">Sebagai inspirasi busana, kami mengundang Anda untuk memilih warna-warna lembut berikut.</p>
+      <p class="palette-sub">Kami mengundang para tamu untuk mengenakan busana dengan nuansa warna berikut sebagai inspirasi, agar selaras dengan suasana perayaan kami.</p>
       <div class="palette-swatches" aria-label="Palet warna busana">
         <div class="swatch-item"><span class="swatch-dot" style="background:#7B8777"></span><span class="swatch-name">Sage</span></div>
         <div class="swatch-item"><span class="swatch-dot" style="background:#C9A5A0"></span><span class="swatch-name">Dusty Rose</span></div>
@@ -597,6 +597,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
       <p class="eyebrow">Bukti Registrasi</p>
       <h3 class="success-title">Konfirmasi Diterima</h3>
       <p id="guest-session-text" class="success-session"></p>
+      <p class="section-copy">Terima kasih, konfirmasi kehadiran Anda telah kami terima. Kami menantikan kebersamaan bersama Anda di hari istimewa kami.</p>
       <p style="font-size:10px;margin-top:25px">Guest ID</p>
       <p id="guest-id-text" class="guest-code"></p>
       <img id="guest-qr" class="guest-qr" alt="QR Code Tamu">
@@ -608,7 +609,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
 <footer class="footer">
   <p class="eyebrow" style="color:#C3B29E">Forever &amp; Always</p>
   <h2 class="footer-title">Evi &amp; Rama</h2>
-  <p class="footer-copy">Terima kasih telah menjadi bagian dari perjalanan dan kebahagiaan kami. Doa baik Anda akan selalu menjadi kenangan berharga bagi kami.</p>
+  <p class="footer-copy">Dengan penuh cinta dan rasa syukur, kami memulai babak baru dalam perjalanan hidup kami. Semoga kebahagiaan hari ini menjadi kenangan indah yang selalu tersimpan.</p>
   <div class="rule"></div>
   <p class="footer-names">Evi &amp; Rama</p>
   <p class="footer-date">09.09.2028</p>
@@ -648,10 +649,15 @@ if(sessionParam==='akad'||sessionParam==='1'||sessionParam==='keluarga'){
 const targetDate=Date.UTC(2028,8,9,2,0,0); // 09.09.2028 09:00 WIB
 const countdownIds=['days','hours','minutes','seconds'];
 function updateCountdown(){
-  const diff=targetDate-Date.now();
-  if(diff<=0){
-    countdownIds.forEach(id=>document.getElementById(id).textContent='00');
-    document.getElementById('countdown-caption').textContent='The day has arrived';
+  const nowMs=Date.now();
+  const diff=targetDate-nowMs;
+  if(!Number.isFinite(diff)||diff<=0){
+    countdownIds.forEach(id=>{
+      const el=document.getElementById(id);
+      if(el)el.textContent='00';
+    });
+    const cap=document.getElementById('countdown-caption');
+    if(cap)cap.textContent='The day has arrived';
     return;
   }
   const values=[
@@ -660,7 +666,10 @@ function updateCountdown(){
     Math.floor(diff/60000)%60,
     Math.floor(diff/1000)%60
   ];
-  countdownIds.forEach((id,index)=>document.getElementById(id).textContent=String(values[index]).padStart(2,'0'));
+  countdownIds.forEach((id,index)=>{
+    const el=document.getElementById(id);
+    if(el)el.textContent=String(values[index]).padStart(2,'0');
+  });
 }
 updateCountdown();
 const countdownTimer=window.setInterval(()=>{
