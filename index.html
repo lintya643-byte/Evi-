@@ -25,7 +25,7 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .center{text-align:center}
 .section{padding:112px 24px}
 .section-title{font-family:var(--serif);font-size:clamp(40px,5.8vw,58px);line-height:1.02;font-weight:400;margin:16px 0 0;letter-spacing:-.7px}
-.section-copy{max-width:455px;margin:16px auto 0;font-size:11.5px;line-height:2.05;color:var(--muted)}
+.section-copy{max-width:455px;margin:18px auto 0;font-size:11.5px;line-height:2.05;color:var(--muted)}
 .rule{width:46px;height:1px;background:var(--champagne);margin:28px auto}
 /* COVER */
 .hero-spacer{height:100svh}
@@ -38,12 +38,12 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,21,18,.12),rgba(24,21,18,.15) 48%,rgba(24,21,18,.82) 100%)}
 .hero-grain{position:absolute;inset:0;opacity:.14;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");mix-blend-mode:soft-light}
 .hero-frame{position:absolute;inset:18px;border:1px solid rgba(255,255,255,.3);pointer-events:none;opacity:0;animation:fadeIn 1.8s ease .5s forwards}
-.hero-content{position:relative;z-index:2;width:100%;max-width:600px;height:100%;margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:14px;padding-bottom:clamp(42px,8vh,72px)}
-.hero-guest-box{padding:12px 24px;background:rgba(24,21,18,.34);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.22);opacity:0;animation:fadeUp 1.2s var(--ease) .35s forwards}
+.hero-content{position:relative;z-index:2;width:100%;max-width:600px;height:100%;margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:18px;padding-bottom:clamp(46px,8vh,76px)}
+.hero-guest-box{padding:13px 26px;background:rgba(24,21,18,.34);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.22);opacity:0;animation:fadeUp 1.2s var(--ease) .35s forwards}
 .guest-label{color:#E9E0D3;font-size:8px;letter-spacing:3px;text-transform:uppercase;margin:0 0 6px}
 .hero #guest-name{color:#fff;font-family:var(--serif);font-size:clamp(22px,5vw,28px);font-weight:500;line-height:1.2;margin:0;overflow-wrap:anywhere;text-shadow:0 2px 15px #0009}
 .hero-session-tag{color:#E6DEC1;font-size:8px;letter-spacing:2px;text-transform:uppercase;margin:6px 0 0}
-.hero-bottom{margin-top:4px;background:rgba(245,241,233,.16);backdrop-filter:blur(9px);border:1px solid rgba(255,255,255,.7);color:white;padding:14px 34px;font-size:8px;letter-spacing:3px;text-transform:uppercase;opacity:0;animation:fadeUp 1s var(--ease) .55s forwards;transition:background .35s,color .35s,letter-spacing .35s}
+.hero-bottom{margin-top:2px;background:rgba(245,241,233,.16);backdrop-filter:blur(9px);border:1px solid rgba(255,255,255,.7);color:white;padding:14px 34px;font-size:8px;letter-spacing:3px;text-transform:uppercase;opacity:0;animation:fadeUp 1s var(--ease) .55s forwards;transition:background .35s,color .35s,letter-spacing .35s}
 .hero-bottom:hover{background:var(--white);color:var(--ink);letter-spacing:4px}
 .hero-bottom:disabled{opacity:.5;cursor:wait}
 @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
@@ -56,7 +56,7 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .lily-corner-top-right{right:-6px;transform:translate(25px,-20px)}
 .opening.visible .lily-corner-top-left{opacity:.68;transform:scaleX(-1) translate(0,0)}
 .opening.visible .lily-corner-top-right{opacity:.68;transform:translate(0,0)}
-.verse{font-family:var(--serif);font-style:italic;font-size:clamp(21px,3vw,28px);line-height:1.72;max-width:620px;margin:32px auto 18px;padding:0 12px}
+.verse{font-family:var(--serif);font-style:italic;font-size:clamp(21px,3vw,28px);line-height:1.72;max-width:620px;margin:34px auto 16px;padding:0 12px}
 .verse-ref{font-size:8.5px;letter-spacing:2.6px;text-transform:uppercase;color:var(--muted);margin:0}
 /* COUPLE */
 .couple-section{background:var(--cream);padding:116px 24px;overflow:hidden}
@@ -65,8 +65,8 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .lace-textured>*{position:relative;z-index:1}
 .couple-grid{max-width:860px;margin:60px auto 0;display:grid;grid-template-columns:1fr 110px 1fr;align-items:center;gap:26px}
 .person{text-align:center}
-.person-name{font-family:var(--serif);font-size:clamp(27px,3.5vw,37px);line-height:1.12;margin:18px 0 10px;font-weight:500}
-.person-family{font-size:10.5px;line-height:1.95;color:var(--muted);margin:0}
+.person-name{font-family:var(--serif);font-size:clamp(27px,3.5vw,37px);line-height:1.12;margin:18px 0 10px;font-weight:500;min-height:2.24em;display:flex;align-items:center;justify-content:center}
+.person-family{font-size:10.5px;line-height:1.95;color:var(--muted);margin:0;min-height:3.9em}
 .person-family strong{font-weight:500;color:var(--ink)}
 .person-photo{position:relative;width:100%;max-width:250px;height:335px;margin:18px auto;overflow:hidden;background:#D8CFC2;border-radius:150px 150px 2px 2px;border:1px solid rgba(180,154,120,.45);box-shadow:0 15px 35px rgba(53,45,40,.07);opacity:0;transition:transform 1.1s var(--ease),opacity .9s ease}
 .person-bride .person-photo{transform:translateX(35px)}
@@ -97,7 +97,7 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .ticket-stub strong{color:var(--ink);font-weight:500}
 /* DATE */
 .date-section{background:var(--paper);padding:110px 24px;overflow:hidden}
-.std-stage{position:relative;width:100%;max-width:460px;min-height:530px;margin:44px auto 22px;opacity:0;transform:translateY(24px);transition:opacity .95s ease,transform 1.1s var(--ease)}
+.std-stage{position:relative;width:100%;max-width:460px;min-height:530px;margin:44px auto 26px;opacity:0;transform:translateY(24px);transition:opacity .95s ease,transform 1.1s var(--ease)}
 .date-section.visible .std-stage{opacity:1;transform:translateY(0)}
 .envelope-wrapper{position:relative;width:254px;margin:0 auto;z-index:2;filter:drop-shadow(0 12px 24px rgba(57,51,45,.08))}
 .envelope-flap{width:0;height:0;border-left:127px solid transparent;border-right:127px solid transparent;border-bottom:84px solid #D9CEBC;border-radius:4px;position:relative;z-index:1}
@@ -120,22 +120,22 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .cd-pill{padding:16px 8px 14px;border-radius:999px;background:var(--white);border:1px solid var(--line);box-shadow:0 8px 20px rgba(57,51,45,.04);text-align:center}
 .count-number{display:block;font-family:var(--serif);font-size:clamp(26px,4.8vw,34px);font-weight:500;line-height:1;margin-bottom:5px;color:var(--ink)}
 .count-label{display:block;font-size:7px;font-weight:500;text-transform:uppercase;letter-spacing:1.8px;color:var(--sage)}
-.venue{max-width:650px;margin:52px auto 0;padding:46px 28px;background:var(--white);border:1px solid var(--line);position:relative;opacity:0;transform:translateY(20px);transition:opacity .9s ease .15s,transform 1s var(--ease) .15s}
+.venue{max-width:650px;margin:56px auto 0;padding:48px 30px;background:var(--white);border:1px solid var(--line);position:relative;opacity:0;transform:translateY(20px);transition:opacity .9s ease .15s,transform 1s var(--ease) .15s}
 .venue:before,.venue:after{content:'';position:absolute;width:17px;height:17px;border:1px solid var(--line);border-radius:50%;background:var(--paper);top:50%;transform:translateY(-50%)}
 .venue:before{left:-9px}
 .venue:after{right:-9px}
 .date-section.visible .venue{opacity:1;transform:translateY(0)}
-.venue-name{font-family:var(--serif);font-size:36px;margin:14px 0 8px;font-weight:500}
-.venue-address{font-size:10.5px;color:var(--muted);line-height:2.15;margin:0 0 16px}
-.venue-meta{display:block;margin-top:6px;letter-spacing:1.4px;text-transform:uppercase;font-size:8.5px;color:var(--sage);font-weight:600}
-.sessions-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0 32px;text-align:left}
-.session-card{padding:20px 18px;background:var(--paper);border:1px solid var(--line);transition:border-color .25s,box-shadow .25s}
+.venue-name{font-family:var(--serif);font-size:36px;margin:14px 0 10px;font-weight:500}
+.venue-address{font-size:10.5px;color:var(--muted);line-height:2.2;margin:0 0 18px}
+.venue-meta{display:block;margin-top:8px;letter-spacing:1.5px;text-transform:uppercase;font-size:8.5px;color:var(--sage);font-weight:600}
+.sessions-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:28px 0 34px;text-align:left}
+.session-card{padding:22px 20px;background:var(--paper);border:1px solid var(--line);transition:border-color .25s,box-shadow .25s}
 .session-card.is-highlighted{border-color:var(--sage);background:#F2F4F0;box-shadow:0 6px 18px rgba(123,135,119,.12)}
 .session-badge{display:inline-block;font-size:7px;letter-spacing:2px;text-transform:uppercase;color:var(--sage);font-weight:600;margin-bottom:6px}
 .session-title{font-family:var(--serif);font-size:23px;font-weight:500;margin:0 0 4px;color:var(--ink)}
-.session-time{font-size:10px;letter-spacing:1.1px;color:var(--ink);margin:0 0 6px;font-weight:500}
-.session-note{font-size:9.8px;line-height:1.7;color:var(--muted);margin:0}
-.outline-btn{display:inline-block;margin-top:4px;border:1px solid var(--ink);padding:12px 26px;font-size:8px;letter-spacing:2px;text-transform:uppercase;transition:background .3s,color .3s,transform .3s}
+.session-time{font-size:10px;letter-spacing:1.1px;color:var(--ink);margin:0 0 8px;font-weight:500}
+.session-note{font-size:9.8px;line-height:1.75;color:var(--muted);margin:0}
+.outline-btn{display:inline-block;margin-top:6px;border:1px solid var(--ink);padding:12px 26px;font-size:8px;letter-spacing:2px;text-transform:uppercase;transition:background .3s,color .3s,transform .3s}
 .outline-btn:hover{background:var(--ink);color:var(--white);transform:translateY(-2px)}
 /* GALLERY */
 .gallery-section{background:var(--cream);padding:112px 24px;overflow:hidden}
@@ -173,6 +173,7 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .timeline-section.visible .timeline-item:nth-child(2){transition-delay:.13s}
 .timeline-section.visible .timeline-item:nth-child(3){transition-delay:.2s}
 .timeline-section.visible .timeline-item:nth-child(4){transition-delay:.27s}
+.timeline-section.visible .timeline-item:nth-child(5){transition-delay:.34s}
 .timeline-item:last-child{border-bottom:0}
 .timeline-marker{position:relative;display:flex;justify-content:center;align-self:stretch}
 .timeline-marker:before{content:'';position:absolute;top:14px;bottom:-38px;left:50%;width:1px;background:var(--line);transform:translateX(-50%)}
@@ -188,24 +189,24 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;height:1
 .note-title{font-family:var(--serif);font-size:30px;margin:0 0 8px;font-weight:500}
 .palette-sub{font-size:10.5px;line-height:1.85;color:var(--muted);margin:0 0 24px}
 .palette-swatches{display:flex;flex-wrap:wrap;justify-content:center;gap:25px}
-.swatch-item{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:65px}
+.swatch-item{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:72px}
 .swatch-dot{width:39px;height:39px;border-radius:50%;border:1px solid rgba(53,45,40,.12);box-shadow:0 3px 10px #0000000c}
-.swatch-name{font-size:7px;letter-spacing:1.3px;text-transform:uppercase;color:var(--ink)}
+.swatch-name{font-size:7.5px;letter-spacing:1.3px;text-transform:uppercase;color:var(--ink);font-weight:500}
 .cat-accent{display:block;width:clamp(74px,16vw,96px);height:auto;margin:18px 0 0 auto;pointer-events:none;opacity:0;transform:translateX(25px);transition:opacity .9s ease,transform 1s var(--ease)}
 .timeline-section.visible .cat-accent{opacity:.9;transform:translateX(0)}
 /* GIFT & RSVP */
 .gift-section{background:var(--cream);overflow:hidden}
 .centre-lily-divider{width:min(170px,48vw);height:auto;margin:0 auto 22px;opacity:0;transform:translateY(20px);transition:opacity .9s ease,transform 1s var(--ease)}
 .gift-section.visible .centre-lily-divider{opacity:.85;transform:translateY(0)}
-.gift-grid{max-width:640px;margin:48px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.gift-card{background:var(--white);padding:36px 22px;border:1px solid var(--line);text-align:center;opacity:0;transform:translateY(25px);transition:opacity .9s ease,transform 1s var(--ease),box-shadow .4s}
+.gift-grid{max-width:640px;margin:48px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.gift-card{background:var(--white);padding:36px 24px;border:1px solid var(--line);text-align:center;opacity:0;transform:translateY(25px);transition:opacity .9s ease,transform 1s var(--ease),box-shadow .4s}
 .gift-section.visible .gift-card{opacity:1;transform:translateY(0)}
 .gift-section.visible .gift-card:nth-child(2){transition-delay:.15s}
 .gift-section.visible .gift-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px #0000000c}
 .gift-bank{font-size:8px;text-transform:uppercase;letter-spacing:2.5px;color:var(--sage)}
 .gift-number{font-family:var(--serif);font-size:23px;margin:18px 0 7px;overflow-wrap:anywhere}
 .gift-owner{font-size:9px;color:var(--muted)}
-.copy-btn{margin-top:18px;background:transparent;border:1px solid var(--line);padding:10px 19px;font-size:7px;letter-spacing:1.7px;text-transform:uppercase;color:var(--ink);transition:.3s}
+.copy-btn{margin-top:22px;background:transparent;border:1px solid var(--line);padding:10px 20px;font-size:7px;letter-spacing:1.7px;text-transform:uppercase;color:var(--ink);transition:.3s}
 .copy-btn:hover{background:var(--ink);color:white}
 .rsvp-section{background:var(--paper)}
 .rsvp-form{max-width:470px;margin:44px auto 0;background:var(--white);padding:36px;border:1px solid var(--line);text-align:left;opacity:0;transform:translateY(20px);transition:opacity .9s ease,transform 1s var(--ease)}
@@ -240,12 +241,13 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
 .section,.couple-section,.gallery-section,.date-section{padding:84px 18px}
 .opening{min-height:100svh;padding:92px 20px}
 .lily-corner-top-left,.lily-corner-top-right{width:68px}
-.verse{font-size:19.5px;line-height:1.7;margin:26px auto 18px;padding:0 6px}
+.verse{font-size:19.5px;line-height:1.7;margin:28px auto 16px;padding:0 6px}
 .section-title{font-size:40px}
 .section-copy{font-size:11px;line-height:1.98}
 .hero{padding:28px 18px}
 .hero-frame{inset:12px}
 .couple-grid{grid-template-columns:1fr;gap:16px;margin-top:42px}
+.person-name,.person-family{min-height:auto}
 .couple-bridge{margin:0;gap:2px}
 .desktop-arrow{display:none}
 .mobile-arrow{display:block}
@@ -275,9 +277,9 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
 .couple-script{position:static;grid-column:1 / -1;text-align:center;font-size:38px;margin-top:6px}
 .countdown-pills{gap:7px}
 .cd-pill{padding:14px 4px 12px}
-.venue{padding:36px 16px;margin-top:38px}
+.venue{padding:38px 18px;margin-top:42px}
 .venue-name{font-size:30px}
-.sessions-grid{grid-template-columns:1fr;gap:12px}
+.sessions-grid{grid-template-columns:1fr;gap:14px}
 .gallery-grid{gap:12px;margin-top:36px}
 .gallery-item{padding:4px}
 .lightbox-nav{width:36px;height:36px;font-size:18px}
@@ -292,12 +294,12 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
 .timeline-content{grid-column:2;gap:2px}
 .timeline-title{font-size:20px}
 .timeline-desc{font-size:11.5px}
-.gift-grid{grid-template-columns:1fr;gap:14px;margin-top:36px}
+.gift-grid{grid-template-columns:1fr;gap:18px;margin-top:36px}
 .gift-card{padding:30px 18px}
 .rsvp-form{padding:26px 18px;margin-top:34px}
 .note{padding:28px 16px}
 .palette-swatches{gap:20px}
-.swatch-item{min-width:55px}
+.swatch-item{min-width:60px}
 .swatch-dot{width:34px;height:34px}
 .footer{padding:76px 22px 32px}
 .music-btn{width:41px;height:41px;right:17px;bottom:18px}
@@ -320,7 +322,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
       <p id="guest-name">Keluarga &amp; Sahabat</p>
       <p id="hero-session-tag" class="hero-session-tag" hidden></p>
     </div>
-    <button type="button" class="hero-bottom" id="open-invitation">Open Invitation ↓</button>
+    <button type="button" class="hero-bottom" id="open-invitation">Buka Undangan</button>
   </div>
 </header>
 <div id="hero-spacer" class="hero-spacer" aria-hidden="true"></div>
@@ -331,7 +333,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
   <blockquote class="verse">"Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang."</blockquote>
   <p class="verse-ref">QS. Ar-Rum: 21</p>
   <div class="rule"></div>
-  <p class="section-copy">Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk hadir serta berbagi kebahagiaan di hari istimewa kami.</p>
+  <p class="section-copy">Dengan penuh rasa syukur, kami mengundang keluarga dan sahabat untuk hadir dan berbagi kebahagiaan bersama kami.</p>
 </section>
 <section class="couple-section lace-textured reveal">
   <div class="container center">
@@ -392,8 +394,8 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
         </div>
       </div>
       <div class="ticket-stub">
-        <span>Journey: <strong>2026 — 2028</strong></span>
-        <span>Venue: <strong>Kebin Coffee &amp; Eatery</strong></span>
+        <span>Periode: <strong>2026 — 2028</strong></span>
+        <span>Lokasi: <strong>Kebin Coffee &amp; Eatery</strong></span>
       </div>
     </div>
   </div>
@@ -435,22 +437,22 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
         Bubulak, Bogor Barat, Kota Bogor, Jawa Barat
         <span class="venue-meta">Minggu, 9 September 2028</span>
       </p>
-      <p class="section-copy">Satu hari istimewa dengan dua rangkaian acara bersama keluarga dan sahabat.</p>
+      <p class="section-copy">Dua rangkaian acara disiapkan untuk menyambut keluarga inti, keluarga besar, dan sahabat.</p>
       <div class="sessions-grid">
         <div class="session-card" id="session-card-akad">
-          <span class="session-badge">Sesi 1 · Keluarga Inti</span>
-          <h4 class="session-title">Akad Nikah</h4>
+          <span class="session-badge">Sesi 1 · Khusus Keluarga Inti</span>
+          <h4 class="session-title">Akad Nikah &amp; Ramah Tamah</h4>
           <p class="session-time">09.00 – 10.15 WIB</p>
-          <p class="session-note">Prosesi akad nikah yang dihadiri secara khidmat oleh keluarga inti kedua mempelai.</p>
+          <p class="session-note">Prosesi akad nikah dan ramah tamah bersama keluarga inti.</p>
         </div>
         <div class="session-card" id="session-card-mingle">
-          <span class="session-badge">Sesi 2 · Tamu Undangan</span>
-          <h4 class="session-title">Ramah Tamah</h4>
+          <span class="session-badge">Sesi 2 · Keluarga &amp; Sahabat</span>
+          <h4 class="session-title">Silaturahmi &amp; Jamuan</h4>
           <p class="session-time">10.15 – 13.00 WIB</p>
-          <p class="session-note">Momen silaturahmi, santap bersama, dan berfoto bersama keluarga serta sahabat.</p>
+          <p class="session-note">Silaturahmi bersama keluarga dan sahabat, menikmati hidangan, serta mengabadikan momen bersama kedua mempelai.</p>
         </div>
       </div>
-      <a href="https://maps.google.com/?q=Kebin+Coffee+%26+Eatery+Bogor" target="_blank" rel="noopener noreferrer" class="outline-btn">View Location</a>
+      <a href="https://maps.google.com/?q=Kebin+Coffee+%26+Eatery+Bogor" target="_blank" rel="noopener noreferrer" class="outline-btn">Lihat Lokasi</a>
     </div>
   </div>
 </section>
@@ -480,15 +482,15 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
   <div class="container center">
     <p class="eyebrow">Event Chronology</p>
     <h2 class="section-title">Order of Events</h2>
-    <p class="section-copy">Kronologi rangkaian acara di lokasi (terpisah dari pembagian sesi tamu pada kartu di atas).</p>
-    <div class="timeline-legend">Kronologi Waktu · Kebin Coffee &amp; Eatery</div>
+    <p class="section-copy">Berikut rangkaian acara yang akan berlangsung pada hari istimewa kami.</p>
+    <div class="timeline-legend">Kronologi Waktu · Terpisah dari Pembagian Sesi</div>
     <div class="timeline">
       <div class="timeline-item">
         <span class="timeline-time">08.45 WIB</span>
         <div class="timeline-marker"></div>
         <div class="timeline-content">
-          <span class="timeline-title">Family Arrival</span>
-          <p class="timeline-desc">Penyambutan keluarga inti di Kebin Coffee &amp; Eatery.</p>
+          <span class="timeline-title">Kedatangan Keluarga</span>
+          <p class="timeline-desc">Penyambutan keluarga inti sebelum prosesi dimulai.</p>
         </div>
       </div>
       <div class="timeline-item">
@@ -496,30 +498,38 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
         <div class="timeline-marker"></div>
         <div class="timeline-content">
           <span class="timeline-title">Akad Nikah</span>
-          <p class="timeline-desc">Prosesi akad nikah yang dihadiri oleh keluarga inti kedua mempelai.</p>
+          <p class="timeline-desc">Prosesi akad nikah dan ramah tamah bersama keluarga inti.</p>
         </div>
       </div>
       <div class="timeline-item">
         <span class="timeline-time">10.15 WIB</span>
         <div class="timeline-marker"></div>
         <div class="timeline-content">
-          <span class="timeline-title">Reception &amp; Dining</span>
-          <p class="timeline-desc">Ramah tamah, santap bersama, dan dokumentasi bersama para tamu undangan.</p>
+          <span class="timeline-title">Ramah Tamah &amp; Jamuan</span>
+          <p class="timeline-desc">Silaturahmi bersama keluarga dan sahabat, menikmati hidangan, serta mengabadikan momen bersama kedua mempelai.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <span class="timeline-time">12.15 WIB</span>
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <span class="timeline-title">Penutupan Rangkaian</span>
+          <p class="timeline-desc">Momen terakhir untuk berbagi kebersamaan dan mengabadikan kenangan.</p>
         </div>
       </div>
       <div class="timeline-item">
         <span class="timeline-time">13.00 WIB</span>
         <div class="timeline-marker"></div>
         <div class="timeline-content">
-          <span class="timeline-title">Closing Moments</span>
-          <p class="timeline-desc">Penutupan acara dan momen perpisahan hangat bersama keluarga serta sahabat.</p>
+          <span class="timeline-title">Selesai Acara</span>
+          <p class="timeline-desc">Seluruh rangkaian acara selesai. Terima kasih telah hadir dan berbagi kebahagiaan bersama kami.</p>
         </div>
       </div>
     </div>
-    <p class="timeline-note">Susunan waktu dapat menyesuaikan dengan jalannya acara. Terima kasih telah meluangkan waktu untuk berbagi kebahagiaan bersama kami.</p>
+    <p class="timeline-note">Susunan waktu dapat menyesuaikan dengan jalannya acara.</p>
     <div class="note">
       <h3 class="note-title">Color Palette</h3>
-      <p class="palette-sub">Kami mengajak keluarga dan sahabat untuk mengenakan busana dengan nuansa warna hangat dan lembut, seperti sage, dusty rose, butter cream, serta warna-warna bumi yang natural.</p>
+      <p class="palette-sub">Nuansa busana hangat dan lembut yang selaras dengan suasana acara.</p>
       <div class="palette-swatches" aria-label="Palet warna busana">
         <div class="swatch-item"><span class="swatch-dot" style="background:#7B8777"></span><span class="swatch-name">Sage</span></div>
         <div class="swatch-item"><span class="swatch-dot" style="background:#C9A5A0"></span><span class="swatch-name">Dusty Rose</span></div>
@@ -540,13 +550,13 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
         <p class="gift-bank">BCA</p>
         <p id="rek-1" class="gift-number">7015346175</p>
         <p class="gift-owner">a.n. Evi Lintya Alvani</p>
-        <button type="button" class="copy-btn" onclick="copyText('rek-1',this)">Copy Account</button>
+        <button type="button" class="copy-btn" onclick="copyText('rek-1',this)">Salin Rekening</button>
       </div>
       <div class="gift-card">
         <p class="gift-bank">BCA</p>
         <p id="rek-2" class="gift-number">8410888701</p>
         <p class="gift-owner">a.n. Muhammad Rizqi Ramadlani</p>
-        <button type="button" class="copy-btn" onclick="copyText('rek-2',this)">Copy Account</button>
+        <button type="button" class="copy-btn" onclick="copyText('rek-2',this)">Salin Rekening</button>
       </div>
     </div>
   </div>
@@ -555,7 +565,7 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
   <div class="container center">
     <p class="eyebrow">Kindly RSVP</p>
     <h2 class="section-title">RSVP</h2>
-    <p class="section-copy">Kehadiran Anda merupakan kebahagiaan bagi kami. Mohon konfirmasikan kehadiran melalui formulir berikut.</p>
+    <p class="section-copy">Mohon konfirmasikan kehadiran Anda melalui formulir berikut.</p>
     <form id="rsvp-form" class="rsvp-form">
       <div class="form-group">
         <label for="nama">Nama Lengkap</label>
@@ -565,8 +575,8 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
         <label for="sesi">Sesi Kehadiran</label>
         <select id="sesi" name="sesi" required>
           <option value="" disabled selected>Pilih sesi</option>
-          <option value="Sesi 1: Akad Nikah">Sesi 1 · Akad Nikah (09.00–10.15 WIB)</option>
-          <option value="Sesi 2: Ramah Tamah">Sesi 2 · Ramah Tamah (10.15–13.00 WIB)</option>
+          <option value="Sesi 1: Akad Nikah & Ramah Tamah">Sesi 1 · Akad Nikah &amp; Ramah Tamah (09.00–10.15 WIB)</option>
+          <option value="Sesi 2: Silaturahmi & Jamuan">Sesi 2 · Silaturahmi &amp; Jamuan (10.15–13.00 WIB)</option>
         </select>
       </div>
       <div class="form-group">
@@ -581,28 +591,28 @@ body.invitation-open .music-btn{opacity:1;pointer-events:auto}
         <label for="ucapan">Ucapan &amp; Doa</label>
         <textarea id="ucapan" name="ucapan" rows="4" maxlength="1000" placeholder="Tuliskan doa terbaik untuk kami..."></textarea>
       </div>
-      <button type="submit" id="submit-btn" class="submit-btn">Confirm Attendance</button>
+      <button type="submit" id="submit-btn" class="submit-btn">Kirim Konfirmasi</button>
     </form>
     <div id="rsvp-success" class="success-box" hidden>
       <p class="eyebrow">Thank You</p>
       <h3 class="success-title">Your Wishes Matter</h3>
       <p id="guest-session-text" class="success-session"></p>
-      <p class="section-copy">Terima kasih atas konfirmasi kehadiran serta doa dan harapan baik yang telah diberikan.</p>
+      <p class="section-copy">Terima kasih atas doa, ucapan, dan kesediaan Anda menjadi bagian dari hari istimewa kami.</p>
       <p style="font-size:10px;margin-top:25px">Guest ID</p>
       <p id="guest-id-text" class="guest-code"></p>
       <img id="guest-qr" class="guest-qr" alt="QR Code Tamu">
-      <p class="timeline-desc">Simpan QR Code ini untuk ditunjukkan saat registrasi tamu.</p>
-      <button type="button" class="copy-btn" onclick="copyText('guest-id-text',this)">Copy Guest ID</button>
+      <p class="timeline-desc">Tunjukkan QR Code dan Guest ID ini kepada petugas saat registrasi di lokasi acara.</p>
+      <button type="button" class="copy-btn" onclick="copyText('guest-id-text',this)">Salin ID Tamu</button>
     </div>
   </div>
 </section>
 <footer class="footer">
-  <p class="eyebrow" style="color:#C3B29E">Closing Moments</p>
-  <h2 class="footer-title">Forever &amp; Always</h2>
-  <p class="footer-copy">Dengan penuh sukacita, kami menantikan kehadiran keluarga dan sahabat untuk berbagi kebahagiaan serta mengiringi awal perjalanan rumah tangga kami dengan doa terbaik.</p>
+  <p class="eyebrow" style="color:#C3B29E">Forever &amp; Always</p>
+  <h2 class="footer-title">Evi &amp; Rama</h2>
+  <p class="footer-copy">Seluruh rangkaian acara selesai. Terima kasih telah hadir dan berbagi kebahagiaan bersama kami.</p>
   <div class="rule"></div>
   <p class="footer-names">Evi &amp; Rama</p>
-  <p class="footer-date">MINGGU, 9 SEPTEMBER 2028</p>
+  <p class="footer-date">09.09.2028</p>
   <p class="footer-credit">MADE WITH LOVE · EVI &amp; RAMA</p>
 </footer>
 <audio id="bg-music" loop preload="none">
@@ -626,21 +636,21 @@ const sesiSelect=document.getElementById('sesi');
 const akadCard=document.getElementById('session-card-akad');
 const mingleCard=document.getElementById('session-card-mingle');
 if(sessionParam==='akad'||sessionParam==='1'||sessionParam==='keluarga'){
-  sesiSelect.value='Sesi 1: Akad Nikah';
+  sesiSelect.value='Sesi 1: Akad Nikah & Ramah Tamah';
   akadCard.classList.add('is-highlighted');
-  heroSessionTag.textContent='Sesi 1 · Akad Nikah';
+  heroSessionTag.textContent='Sesi 1 · Khusus Keluarga Inti';
   heroSessionTag.hidden=false;
 }else if(sessionParam==='mingle'||sessionParam==='2'||sessionParam==='tamu'){
-  sesiSelect.value='Sesi 2: Ramah Tamah';
+  sesiSelect.value='Sesi 2: Silaturahmi & Jamuan';
   mingleCard.classList.add('is-highlighted');
-  heroSessionTag.textContent='Sesi 2 · Ramah Tamah';
+  heroSessionTag.textContent='Sesi 2 · Keluarga & Sahabat';
   heroSessionTag.hidden=false;
 }
 const targetDate=new Date('2028-09-09T09:00:00+07:00').getTime();
 const countdownIds=['days','hours','minutes','seconds'];
 function updateCountdown(){
-  const diff=Math.max(0,targetDate-Date.now());
-  if(diff===0){
+  const diff=targetDate-Date.now();
+  if(diff<=0){
     countdownIds.forEach(id=>document.getElementById(id).textContent='00');
     document.getElementById('countdown-caption').textContent='The day has arrived';
     return;
@@ -754,7 +764,7 @@ async function copyText(id,button){
       if(!copied)throw new Error('Clipboard unavailable');
     }
     const original=button.textContent;
-    button.textContent='Copied ✓';
+    button.textContent='Tersalin ✓';
     button.disabled=true;
     window.setTimeout(()=>{
       button.textContent=original;
