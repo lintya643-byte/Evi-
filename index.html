@@ -259,8 +259,8 @@ html.invitation-locked,body.invitation-locked{overflow:hidden!important;overscro
 .footer-credit{margin-top:45px;padding-top:17px;border-top:1px solid rgba(222,195,191,.28);font-size:7px;letter-spacing:2px;color:#D5DDD2}
 .reveal{opacity:0;transform:translateY(25px);transition:opacity 1s ease,transform 1.1s var(--ease)}
 .reveal.visible{opacity:1;transform:translateY(0)}
-/* FLOATING MUSIC BUTTON (compact & safe-area aware) */
-.music-btn{position:fixed;z-index:150;bottom:calc(18px + env(safe-area-inset-bottom));right:calc(16px + env(safe-area-inset-right));width:42px;height:42px;border-radius:50%;border:1px solid rgba(252,251,248,.92);background:rgba(95,109,91,.94);color:white;display:flex;justify-content:center;align-items:center;font-size:15px;box-shadow:0 6px 18px rgba(24,21,18,.22);opacity:0;pointer-events:none;transition:opacity .4s ease,transform .25s ease,background .25s ease}
+/* FLOATING MUSIC BUTTON (36px desktop / 34px mobile, safe-area aware) */
+.music-btn{position:fixed;z-index:150;bottom:calc(16px + env(safe-area-inset-bottom));right:calc(14px + env(safe-area-inset-right));width:36px;height:36px;border-radius:50%;border:1px solid rgba(252,251,248,.92);background:rgba(95,109,91,.94);color:white;display:flex;justify-content:center;align-items:center;font-size:13px;line-height:1;box-shadow:0 5px 14px rgba(24,21,18,.2);opacity:0;pointer-events:none;transition:opacity .4s ease,transform .25s ease,background .25s ease}
 .music-btn:hover{background:var(--rose)}
 .music-btn.playing{animation:spin 7s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -336,7 +336,7 @@ body.lightbox-active .music-btn{opacity:0;pointer-events:none}
 .swatch-item{min-width:60px}
 .swatch-dot{width:34px;height:34px}
 .footer{padding:72px 22px 104px}
-.music-btn{width:40px;height:40px;font-size:14.5px;right:calc(14px + env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom))}
+.music-btn{width:34px;height:34px;font-size:12.5px;right:calc(12px + env(safe-area-inset-right));bottom:calc(14px + env(safe-area-inset-bottom))}
 }
 @media(prefers-reduced-motion:reduce){
 *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
